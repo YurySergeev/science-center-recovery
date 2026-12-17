@@ -13,7 +13,8 @@ st.markdown("Rules of the form *if an organization has these traits, then it ten
 
 ru = data.load("rules")
 c1, c2, c3, c4 = st.columns(4)
-min_n = c1.slider("Organizations matching both sides, at least", 5, 30, 5)
+min_n = c1.slider("Matches, at least", 5, 30, 5,
+                  help="Organizations that have the traits and follow the pattern")
 min_conf = c2.slider("Confidence, at least", 0.0, 1.0, 0.0, 0.05)
 min_lift = c3.slider("Lift, at least", 1.2, 3.0, 1.2, 0.1)
 max_p = c4.select_slider("p-value below", options=[0.001, 0.01, 0.05, 0.1, 1.0], value=0.05)

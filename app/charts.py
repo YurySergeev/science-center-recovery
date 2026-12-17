@@ -97,7 +97,7 @@ def mix_bar(bins: list[dict]) -> go.Figure:
         fig.add_trace(go.Bar(x=values, y=labels, orientation="h", name=p, marker_color=COLORS[p],
                              text=[f"{v:.0%}" for v in values], textposition="inside", textangle=0,
                              hovertemplate=f"{p}: %{{x:.0%}}<extra></extra>"))
-    fig.update_layout(barmode="stack", uniformtext=dict(minsize=10, mode="hide"))
+    fig.update_layout(barmode="stack", uniformtext=dict(minsize=10, mode="hide"), legend_traceorder="normal")
     fig.update_xaxes(tickformat=".0%", range=[0, 1])
     fig.update_yaxes(autorange="reversed")
     return _style(fig, 90 + 40 * len(shown))
@@ -118,12 +118,14 @@ def forecast_chart(years: list[int], history: list[dict], forecast: list[dict]) 
             continue
         fx = [f["fy"] for f in rows]
         shown += fx
-        fig.add_trace(go.Scatter(x=fx, y=[f["high"] for f in rows], mode="lines", line=dict(width=0),
-                                 showlegend=False, hoverinfo="skip", legendgroup=label))
-        fig.add_trace(go.Scatter(x=fx, y=[f["low"] for f in rows], mode="lines", line=dict(width=0), fill="tonexty",
+        start = h["median"][-1]
+        fig.add_trace(go.Scatter(x=[years[-1], *fx], y=[start, *[f["high"] for f in rows]], mode="lines",
+                                 line=dict(width=0), showlegend=False, hoverinfo="skip", legendgroup=label))
+        fig.add_trace(go.Scatter(x=[years[-1], *fx], y=[start, *[f["low"] for f in rows]], mode="lines",
+                                 line=dict(width=0), fill="tonexty",
                                  fillcolor=_rgba(color, 0.15), showlegend=False, hoverinfo="skip",
                                  legendgroup=label))
-        fig.add_trace(go.Scatter(x=[years[-1], *fx], y=[h["median"][-1], *[f["median"] for f in rows]],
+        fig.add_trace(go.Scatter(x=[years[-1], *fx], y=[start, *[f["median"] for f in rows]],
                                  mode="lines+markers", line=dict(color=color, width=3, dash="dash"),
                                  showlegend=False, legendgroup=label,
                                  hovertemplate=f"{label} forecast: %{{y:.2f}}<extra></extra>"))

@@ -43,7 +43,7 @@ def color_for(label: str) -> str:
         base, letter = head, tail
     if base not in COLORS:
         return GRAY
-    return _lighter(COLORS[base], min(0.25 * (ord(letter) - 65), 0.75)) if letter else COLORS[base]
+    return _lighter(COLORS[base], min(0.17 * (ord(letter) - 65), 0.5)) if letter else COLORS[base]
 
 
 def rule_words(item: str) -> str:

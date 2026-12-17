@@ -44,3 +44,15 @@ def test_forecast_chart_joins_history_and_forecast():
     fig = charts.forecast_chart(YEARS, history, rows)
     assert len(fig.data) == 4
     assert list(fig.data[3].x) == [2021, 2022] and list(fig.data[3].y) == [0.9, 1.0]
+
+
+def test_forecast_range_starts_at_the_last_known_year():
+    history = [{"label": "Recovered", "n": 10, "median": [1.0, 0.5, 0.9]}]
+    rows = [{"pattern": "Recovered", "fy": 2022, "n": 10, "median": 1.0, "low": 0.8, "high": 1.2}]
+    fig = charts.forecast_chart(YEARS, history, rows)
+    assert list(fig.data[1].y) == [0.9, 1.2] and list(fig.data[2].y) == [0.9, 0.8]
+
+
+def test_stacked_bars_list_patterns_in_order():
+    bins = [{"bin": "a", "n": 12, "shares": {"Recovered": 0.5, "Still below": 0.25, "Grew": 0.25}}]
+    assert charts.mix_bar(bins).layout.legend.traceorder == "normal"
