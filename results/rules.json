@@ -1,0 +1,1230 @@
+{
+ "min_count": 5,
+ "settings": {
+  "min_support": 0.04,
+  "min_lift": 1.2,
+  "max_if": 2,
+  "bins": 3,
+  "boot": 200
+ },
+ "rule_counts": {
+  "pass_support_and_lift": 82,
+  "p_below_0.05": 43,
+  "shuffled_p_below_0.05": 10.64
+ },
+ "rules": [
+  {
+   "if": [
+    "exhibit_space=very small",
+    "inst_type=science"
+   ],
+   "then": "Grew",
+   "n_if": 11,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.545,
+   "lift": 4.943,
+   "base_rate": 0.11,
+   "p": 0.0002,
+   "found_again": 0.48
+  },
+  {
+   "if": [
+    "exhibit_space=very small",
+    "region=US"
+   ],
+   "then": "Grew",
+   "n_if": 15,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.467,
+   "lift": 4.229,
+   "base_rate": 0.11,
+   "p": 0.0002,
+   "found_again": 0.495
+  },
+  {
+   "if": [
+    "baseline_attendance=low",
+    "exhibit_space=very small"
+   ],
+   "then": "Grew",
+   "n_if": 13,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.462,
+   "lift": 4.183,
+   "base_rate": 0.11,
+   "p": 0.0008,
+   "found_again": 0.34
+  },
+  {
+   "if": [
+    "exhibit_space=very small"
+   ],
+   "then": "Grew",
+   "n_if": 16,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.438,
+   "lift": 3.965,
+   "base_rate": 0.11,
+   "p": 0.0003,
+   "found_again": 0.69
+  },
+  {
+   "if": [
+    "baseline_attendance=low",
+    "inst_type=science"
+   ],
+   "then": "Grew",
+   "n_if": 28,
+   "n_both": 9,
+   "support": 0.062,
+   "confidence": 0.321,
+   "lift": 2.913,
+   "base_rate": 0.11,
+   "p": 0.0005,
+   "found_again": 0.795
+  },
+  {
+   "if": [
+    "baseline_attendance=low",
+    "region=US"
+   ],
+   "then": "Grew",
+   "n_if": 30,
+   "n_both": 9,
+   "support": 0.062,
+   "confidence": 0.3,
+   "lift": 2.719,
+   "base_rate": 0.11,
+   "p": 0.0009,
+   "found_again": 0.825
+  },
+  {
+   "if": [
+    "earned_share=medium",
+    "expenses_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 8,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.75,
+   "lift": 2.589,
+   "base_rate": 0.29,
+   "p": 0.0076,
+   "found_again": 0.535
+  },
+  {
+   "if": [
+    "earned_share=medium",
+    "revenue_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 8,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.75,
+   "lift": 2.589,
+   "base_rate": 0.29,
+   "p": 0.0076,
+   "found_again": 0.525
+  },
+  {
+   "if": [
+    "earned_share=medium",
+    "revenue_size=large"
+   ],
+   "then": "Still below",
+   "n_if": 10,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.7,
+   "lift": 2.417,
+   "base_rate": 0.29,
+   "p": 0.0066,
+   "found_again": 0.685
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "earned_share=medium"
+   ],
+   "then": "Still below",
+   "n_if": 11,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.636,
+   "lift": 2.197,
+   "base_rate": 0.29,
+   "p": 0.0141,
+   "found_again": 0.585
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "expenses_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 16,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.625,
+   "lift": 2.158,
+   "base_rate": 0.29,
+   "p": 0.0033,
+   "found_again": 0.725
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "revenue_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 16,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.625,
+   "lift": 2.158,
+   "base_rate": 0.29,
+   "p": 0.0033,
+   "found_again": 0.625
+  },
+  {
+   "if": [
+    "earned_share=low"
+   ],
+   "then": "Grew",
+   "n_if": 28,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.214,
+   "lift": 1.942,
+   "base_rate": 0.11,
+   "p": 0.0593,
+   "found_again": 0.36
+  },
+  {
+   "if": [
+    "expenses_per_visitor=high",
+    "revenue_size=large"
+   ],
+   "then": "Still below",
+   "n_if": 20,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.55,
+   "lift": 1.899,
+   "base_rate": 0.29,
+   "p": 0.0079,
+   "found_again": 0.66
+  },
+  {
+   "if": [
+    "revenue_per_visitor=high",
+    "revenue_size=large"
+   ],
+   "then": "Still below",
+   "n_if": 20,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.55,
+   "lift": 1.899,
+   "base_rate": 0.29,
+   "p": 0.0079,
+   "found_again": 0.505
+  },
+  {
+   "if": [
+    "baseline_attendance=low"
+   ],
+   "then": "Grew",
+   "n_if": 48,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.208,
+   "lift": 1.888,
+   "base_rate": 0.11,
+   "p": 0.0106,
+   "found_again": 0.62
+  },
+  {
+   "if": [
+    "earned_share=medium",
+    "region=US"
+   ],
+   "then": "Still below",
+   "n_if": 24,
+   "n_both": 13,
+   "support": 0.09,
+   "confidence": 0.542,
+   "lift": 1.87,
+   "base_rate": 0.29,
+   "p": 0.0041,
+   "found_again": 0.645
+  },
+  {
+   "if": [
+    "exhibit_space=large",
+    "expenses_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 15,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.533,
+   "lift": 1.841,
+   "base_rate": 0.29,
+   "p": 0.0328,
+   "found_again": 0.48
+  },
+  {
+   "if": [
+    "exhibit_space=large",
+    "revenue_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 15,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.533,
+   "lift": 1.841,
+   "base_rate": 0.29,
+   "p": 0.0328,
+   "found_again": 0.395
+  },
+  {
+   "if": [
+    "inst_type=science",
+    "revenue_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 21,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.524,
+   "lift": 1.808,
+   "base_rate": 0.29,
+   "p": 0.013,
+   "found_again": 0.39
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "region=US"
+   ],
+   "then": "Still below",
+   "n_if": 32,
+   "n_both": 16,
+   "support": 0.11,
+   "confidence": 0.5,
+   "lift": 1.726,
+   "base_rate": 0.29,
+   "p": 0.0037,
+   "found_again": 0.82
+  },
+  {
+   "if": [
+    "earned_share=medium"
+   ],
+   "then": "Still below",
+   "n_if": 28,
+   "n_both": 14,
+   "support": 0.097,
+   "confidence": 0.5,
+   "lift": 1.726,
+   "base_rate": 0.29,
+   "p": 0.0075,
+   "found_again": 0.7
+  },
+  {
+   "if": [
+    "inst_type=children",
+    "region=US"
+   ],
+   "then": "Still below",
+   "n_if": 22,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.5,
+   "lift": 1.726,
+   "base_rate": 0.29,
+   "p": 0.0202,
+   "found_again": 0.585
+  },
+  {
+   "if": [
+    "expenses_per_visitor=high",
+    "inst_type=science"
+   ],
+   "then": "Still below",
+   "n_if": 20,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.5,
+   "lift": 1.726,
+   "base_rate": 0.29,
+   "p": 0.0277,
+   "found_again": 0.5
+  },
+  {
+   "if": [
+    "earned_share=low",
+    "exhibit_space=large"
+   ],
+   "then": "Still below",
+   "n_if": 12,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.5,
+   "lift": 1.726,
+   "base_rate": 0.29,
+   "p": 0.0927,
+   "found_again": 0.26
+  },
+  {
+   "if": [
+    "revenue_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 29,
+   "n_both": 14,
+   "support": 0.097,
+   "confidence": 0.483,
+   "lift": 1.667,
+   "base_rate": 0.29,
+   "p": 0.0114,
+   "found_again": 0.55
+  },
+  {
+   "if": [
+    "expenses_per_visitor=high",
+    "region=US"
+   ],
+   "then": "Still below",
+   "n_if": 23,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.478,
+   "lift": 1.651,
+   "base_rate": 0.29,
+   "p": 0.0302,
+   "found_again": 0.435
+  },
+  {
+   "if": [
+    "expenses_per_visitor=high"
+   ],
+   "then": "Still below",
+   "n_if": 28,
+   "n_both": 13,
+   "support": 0.09,
+   "confidence": 0.464,
+   "lift": 1.603,
+   "base_rate": 0.29,
+   "p": 0.0232,
+   "found_again": 0.63
+  },
+  {
+   "if": [
+    "inst_type=children"
+   ],
+   "then": "Still below",
+   "n_if": 24,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.458,
+   "lift": 1.582,
+   "base_rate": 0.29,
+   "p": 0.0433,
+   "found_again": 0.58
+  },
+  {
+   "if": [
+    "inst_type=science",
+    "revenue_size=large"
+   ],
+   "then": "Still below",
+   "n_if": 24,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.458,
+   "lift": 1.582,
+   "base_rate": 0.29,
+   "p": 0.0433,
+   "found_again": 0.46
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "revenue_size=large"
+   ],
+   "then": "Still below",
+   "n_if": 27,
+   "n_both": 12,
+   "support": 0.083,
+   "confidence": 0.444,
+   "lift": 1.534,
+   "base_rate": 0.29,
+   "p": 0.0445,
+   "found_again": 0.42
+  },
+  {
+   "if": [
+    "baseline_attendance=medium",
+    "earned_share=high"
+   ],
+   "then": "Recovered",
+   "n_if": 12,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.917,
+   "lift": 1.528,
+   "base_rate": 0.6,
+   "p": 0.0159,
+   "found_again": 0.685
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "expenses_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 12,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.917,
+   "lift": 1.528,
+   "base_rate": 0.6,
+   "p": 0.0159,
+   "found_again": 0.62
+  },
+  {
+   "if": [
+    "region=US",
+    "revenue_size=large"
+   ],
+   "then": "Still below",
+   "n_if": 25,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.44,
+   "lift": 1.519,
+   "base_rate": 0.29,
+   "p": 0.06,
+   "found_again": 0.38
+  },
+  {
+   "if": [
+    "baseline_attendance=medium",
+    "exhibit_space=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 11,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.909,
+   "lift": 1.515,
+   "base_rate": 0.6,
+   "p": 0.0257,
+   "found_again": 0.515
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "revenue_per_visitor=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 11,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.909,
+   "lift": 1.515,
+   "base_rate": 0.6,
+   "p": 0.0257,
+   "found_again": 0.615
+  },
+  {
+   "if": [
+    "exhibit_space=small"
+   ],
+   "then": "Still below",
+   "n_if": 16,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.438,
+   "lift": 1.51,
+   "base_rate": 0.29,
+   "p": 0.1386,
+   "found_again": 0.295
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "region=Europe"
+   ],
+   "then": "Recovered",
+   "n_if": 10,
+   "n_both": 9,
+   "support": 0.062,
+   "confidence": 0.9,
+   "lift": 1.5,
+   "base_rate": 0.6,
+   "p": 0.0409,
+   "found_again": 0.45
+  },
+  {
+   "if": [
+    "inst_type=science",
+    "region=US"
+   ],
+   "then": "Grew",
+   "n_if": 49,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.163,
+   "lift": 1.48,
+   "base_rate": 0.11,
+   "p": 0.1216,
+   "found_again": 0.27
+  },
+  {
+   "if": [
+    "exhibit_space=large",
+    "inst_type=science"
+   ],
+   "then": "Still below",
+   "n_if": 26,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.423,
+   "lift": 1.461,
+   "base_rate": 0.29,
+   "p": 0.0806,
+   "found_again": 0.31
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "inst_type=other"
+   ],
+   "then": "Recovered",
+   "n_if": 8,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.875,
+   "lift": 1.458,
+   "base_rate": 0.6,
+   "p": 0.0998,
+   "found_again": 0.255
+  },
+  {
+   "if": [
+    "exhibit_space=medium",
+    "revenue_per_visitor=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 8,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.875,
+   "lift": 1.458,
+   "base_rate": 0.6,
+   "p": 0.0998,
+   "found_again": 0.15
+  },
+  {
+   "if": [
+    "inst_type=other",
+    "region=Europe"
+   ],
+   "then": "Recovered",
+   "n_if": 14,
+   "n_both": 12,
+   "support": 0.083,
+   "confidence": 0.857,
+   "lift": 1.429,
+   "base_rate": 0.6,
+   "p": 0.0328,
+   "found_again": 0.54
+  },
+  {
+   "if": [
+    "exhibit_space=medium",
+    "expenses_per_visitor=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 7,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.857,
+   "lift": 1.429,
+   "base_rate": 0.6,
+   "p": 0.1522,
+   "found_again": 0.17
+  },
+  {
+   "if": [
+    "inst_type=other",
+    "revenue_size=large"
+   ],
+   "then": "Recovered",
+   "n_if": 7,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.857,
+   "lift": 1.429,
+   "base_rate": 0.6,
+   "p": 0.1522,
+   "found_again": 0.22
+  },
+  {
+   "if": [
+    "earned_share=low",
+    "inst_type=science"
+   ],
+   "then": "Still below",
+   "n_if": 17,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.412,
+   "lift": 1.422,
+   "base_rate": 0.29,
+   "p": 0.1832,
+   "found_again": 0.155
+  },
+  {
+   "if": [
+    "exhibit_space=large",
+    "region=US"
+   ],
+   "then": "Still below",
+   "n_if": 22,
+   "n_both": 9,
+   "support": 0.062,
+   "confidence": 0.409,
+   "lift": 1.412,
+   "base_rate": 0.29,
+   "p": 0.1394,
+   "found_again": 0.255
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "exhibit_space=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 13,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.846,
+   "lift": 1.41,
+   "base_rate": 0.6,
+   "p": 0.0498,
+   "found_again": 0.465
+  },
+  {
+   "if": [
+    "revenue_size=large"
+   ],
+   "then": "Still below",
+   "n_if": 32,
+   "n_both": 13,
+   "support": 0.09,
+   "confidence": 0.406,
+   "lift": 1.403,
+   "base_rate": 0.29,
+   "p": 0.0789,
+   "found_again": 0.42
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "revenue_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 12,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.833,
+   "lift": 1.389,
+   "base_rate": 0.6,
+   "p": 0.0745,
+   "found_again": 0.285
+  },
+  {
+   "if": [
+    "inst_type=science"
+   ],
+   "then": "Grew",
+   "n_if": 86,
+   "n_both": 13,
+   "support": 0.09,
+   "confidence": 0.151,
+   "lift": 1.37,
+   "base_rate": 0.11,
+   "p": 0.0484,
+   "found_again": 0.505
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "region=US"
+   ],
+   "then": "Recovered",
+   "n_if": 22,
+   "n_both": 18,
+   "support": 0.124,
+   "confidence": 0.818,
+   "lift": 1.364,
+   "base_rate": 0.6,
+   "p": 0.0182,
+   "found_again": 0.53
+  },
+  {
+   "if": [
+    "baseline_attendance=low",
+    "region=Europe"
+   ],
+   "then": "Recovered",
+   "n_if": 16,
+   "n_both": 13,
+   "support": 0.09,
+   "confidence": 0.812,
+   "lift": 1.354,
+   "base_rate": 0.6,
+   "p": 0.0545,
+   "found_again": 0.48
+  },
+  {
+   "if": [
+    "region=Europe"
+   ],
+   "then": "Recovered",
+   "n_if": 42,
+   "n_both": 34,
+   "support": 0.234,
+   "confidence": 0.81,
+   "lift": 1.349,
+   "base_rate": 0.6,
+   "p": 0.0007,
+   "found_again": 0.905
+  },
+  {
+   "if": [
+    "exhibit_space=medium",
+    "region=US"
+   ],
+   "then": "Still below",
+   "n_if": 18,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.389,
+   "lift": 1.343,
+   "base_rate": 0.29,
+   "p": 0.2334,
+   "found_again": 0.21
+  },
+  {
+   "if": [
+    "region=US",
+    "revenue_size=medium"
+   ],
+   "then": "Still below",
+   "n_if": 18,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.389,
+   "lift": 1.343,
+   "base_rate": 0.29,
+   "p": 0.2334,
+   "found_again": 0.125
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "inst_type=science"
+   ],
+   "then": "Recovered",
+   "n_if": 20,
+   "n_both": 16,
+   "support": 0.11,
+   "confidence": 0.8,
+   "lift": 1.333,
+   "base_rate": 0.6,
+   "p": 0.0393,
+   "found_again": 0.375
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "exhibit_space=large"
+   ],
+   "then": "Recovered",
+   "n_if": 10,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.8,
+   "lift": 1.333,
+   "base_rate": 0.6,
+   "p": 0.1581,
+   "found_again": 0.24
+  },
+  {
+   "if": [
+    "earned_share=high",
+    "expenses_per_visitor=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 10,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.8,
+   "lift": 1.333,
+   "base_rate": 0.6,
+   "p": 0.1581,
+   "found_again": 0.395
+  },
+  {
+   "if": [
+    "earned_share=low",
+    "inst_type=other"
+   ],
+   "then": "Recovered",
+   "n_if": 10,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.8,
+   "lift": 1.333,
+   "base_rate": 0.6,
+   "p": 0.1581,
+   "found_again": 0.21
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "exhibit_space=large"
+   ],
+   "then": "Still below",
+   "n_if": 26,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.385,
+   "lift": 1.328,
+   "base_rate": 0.29,
+   "p": 0.1729,
+   "found_again": 0.19
+  },
+  {
+   "if": [
+    "earned_share=high"
+   ],
+   "then": "Recovered",
+   "n_if": 29,
+   "n_both": 23,
+   "support": 0.159,
+   "confidence": 0.793,
+   "lift": 1.322,
+   "base_rate": 0.6,
+   "p": 0.0134,
+   "found_again": 0.665
+  },
+  {
+   "if": [
+    "baseline_attendance=medium",
+    "expenses_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 14,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.786,
+   "lift": 1.31,
+   "base_rate": 0.6,
+   "p": 0.1121,
+   "found_again": 0.22
+  },
+  {
+   "if": [
+    "exhibit_space=medium",
+    "inst_type=science"
+   ],
+   "then": "Recovered",
+   "n_if": 14,
+   "n_both": 11,
+   "support": 0.076,
+   "confidence": 0.786,
+   "lift": 1.31,
+   "base_rate": 0.6,
+   "p": 0.1121,
+   "found_again": 0.335
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "revenue_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 9,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.778,
+   "lift": 1.296,
+   "base_rate": 0.6,
+   "p": 0.2237,
+   "found_again": 0.125
+  },
+  {
+   "if": [
+    "baseline_attendance=medium",
+    "revenue_size=small"
+   ],
+   "then": "Recovered",
+   "n_if": 9,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.778,
+   "lift": 1.296,
+   "base_rate": 0.6,
+   "p": 0.2237,
+   "found_again": 0.105
+  },
+  {
+   "if": [
+    "exhibit_space=medium",
+    "expenses_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 9,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.778,
+   "lift": 1.296,
+   "base_rate": 0.6,
+   "p": 0.2237,
+   "found_again": 0.185
+  },
+  {
+   "if": [
+    "exhibit_space=medium",
+    "revenue_size=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 9,
+   "n_both": 7,
+   "support": 0.048,
+   "confidence": 0.778,
+   "lift": 1.296,
+   "base_rate": 0.6,
+   "p": 0.2237,
+   "found_again": 0.175
+  },
+  {
+   "if": [
+    "exhibit_space=large"
+   ],
+   "then": "Still below",
+   "n_if": 32,
+   "n_both": 12,
+   "support": 0.083,
+   "confidence": 0.375,
+   "lift": 1.295,
+   "base_rate": 0.29,
+   "p": 0.1621,
+   "found_again": 0.215
+  },
+  {
+   "if": [
+    "region=US"
+   ],
+   "then": "Still below",
+   "n_if": 91,
+   "n_both": 34,
+   "support": 0.234,
+   "confidence": 0.374,
+   "lift": 1.29,
+   "base_rate": 0.29,
+   "p": 0.0028,
+   "found_again": 0.83
+  },
+  {
+   "if": [
+    "baseline_attendance=medium",
+    "revenue_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 13,
+   "n_both": 10,
+   "support": 0.069,
+   "confidence": 0.769,
+   "lift": 1.282,
+   "base_rate": 0.6,
+   "p": 0.1567,
+   "found_again": 0.235
+  },
+  {
+   "if": [
+    "baseline_attendance=high"
+   ],
+   "then": "Still below",
+   "n_if": 49,
+   "n_both": 18,
+   "support": 0.124,
+   "confidence": 0.367,
+   "lift": 1.268,
+   "base_rate": 0.29,
+   "p": 0.101,
+   "found_again": 0.345
+  },
+  {
+   "if": [
+    "expenses_per_visitor=medium",
+    "inst_type=science"
+   ],
+   "then": "Still below",
+   "n_if": 22,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.364,
+   "lift": 1.255,
+   "base_rate": 0.29,
+   "p": 0.2772,
+   "found_again": 0.105
+  },
+  {
+   "if": [
+    "baseline_attendance=medium",
+    "inst_type=children"
+   ],
+   "then": "Recovered",
+   "n_if": 12,
+   "n_both": 9,
+   "support": 0.062,
+   "confidence": 0.75,
+   "lift": 1.25,
+   "base_rate": 0.6,
+   "p": 0.2146,
+   "found_again": 0.135
+  },
+  {
+   "if": [
+    "baseline_attendance=medium",
+    "inst_type=other"
+   ],
+   "then": "Recovered",
+   "n_if": 12,
+   "n_both": 9,
+   "support": 0.062,
+   "confidence": 0.75,
+   "lift": 1.25,
+   "base_rate": 0.6,
+   "p": 0.2146,
+   "found_again": 0.24
+  },
+  {
+   "if": [
+    "exhibit_space=large",
+    "expenses_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 8,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.75,
+   "lift": 1.25,
+   "base_rate": 0.6,
+   "p": 0.3094,
+   "found_again": 0.115
+  },
+  {
+   "if": [
+    "expenses_per_visitor=low",
+    "revenue_size=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 8,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.75,
+   "lift": 1.25,
+   "base_rate": 0.6,
+   "p": 0.3094,
+   "found_again": 0.09
+  },
+  {
+   "if": [
+    "revenue_per_visitor=low",
+    "revenue_size=medium"
+   ],
+   "then": "Recovered",
+   "n_if": 8,
+   "n_both": 6,
+   "support": 0.041,
+   "confidence": 0.75,
+   "lift": 1.25,
+   "base_rate": 0.6,
+   "p": 0.3094,
+   "found_again": 0.08
+  },
+  {
+   "if": [
+    "revenue_size=medium"
+   ],
+   "then": "Still below",
+   "n_if": 25,
+   "n_both": 9,
+   "support": 0.062,
+   "confidence": 0.36,
+   "lift": 1.243,
+   "base_rate": 0.29,
+   "p": 0.2665,
+   "found_again": 0.13
+  },
+  {
+   "if": [
+    "inst_type=other"
+   ],
+   "then": "Recovered",
+   "n_if": 35,
+   "n_both": 26,
+   "support": 0.179,
+   "confidence": 0.743,
+   "lift": 1.238,
+   "base_rate": 0.6,
+   "p": 0.0356,
+   "found_again": 0.495
+  },
+  {
+   "if": [
+    "baseline_attendance=high",
+    "expenses_per_visitor=low"
+   ],
+   "then": "Recovered",
+   "n_if": 11,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.727,
+   "lift": 1.212,
+   "base_rate": 0.6,
+   "p": 0.2877,
+   "found_again": 0.12
+  },
+  {
+   "if": [
+    "inst_type=science",
+    "revenue_per_visitor=medium"
+   ],
+   "then": "Still below",
+   "n_if": 23,
+   "n_both": 8,
+   "support": 0.055,
+   "confidence": 0.348,
+   "lift": 1.201,
+   "base_rate": 0.29,
+   "p": 0.3303,
+   "found_again": 0.13
+  }
+ ]
+}

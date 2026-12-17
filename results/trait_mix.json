@@ -1,0 +1,280 @@
+{
+ "patterns": [
+  "Recovered",
+  "Still below",
+  "Grew"
+ ],
+ "overall": {
+  "n": 145,
+  "shares": {
+   "Recovered": 0.6,
+   "Still below": 0.29,
+   "Grew": 0.11
+  }
+ },
+ "traits": [
+  {
+   "trait": "Earned-income share",
+   "about": "Share of revenue from tickets, memberships, shops and programs, FY17-19.",
+   "p": 0.0049,
+   "tested_n": 85,
+   "bins": [
+    {
+     "bin": "low third",
+     "n": 28,
+     "shares": {
+      "Recovered": 0.46,
+      "Still below": 0.32,
+      "Grew": 0.21
+     }
+    },
+    {
+     "bin": "middle third",
+     "n": 28,
+     "shares": {
+      "Recovered": 0.43,
+      "Still below": 0.5,
+      "Grew": 0.07
+     }
+    },
+    {
+     "bin": "high third",
+     "n": 29,
+     "shares": {
+      "Recovered": 0.79,
+      "Still below": 0.21,
+      "Grew": 0.0
+     }
+    },
+    {
+     "bin": "no data",
+     "n": 60,
+     "shares": {
+      "Recovered": 0.65,
+      "Still below": 0.22,
+      "Grew": 0.13
+     }
+    }
+   ]
+  },
+  {
+   "trait": "Region",
+   "about": "Where the organization is.",
+   "p": 0.0066,
+   "tested_n": 145,
+   "bins": [
+    {
+     "bin": "Europe",
+     "n": 42,
+     "shares": {
+      "Recovered": 0.81,
+      "Still below": 0.07,
+      "Grew": 0.12
+     }
+    },
+    {
+     "bin": "US",
+     "n": 91,
+     "shares": {
+      "Recovered": 0.52,
+      "Still below": 0.37,
+      "Grew": 0.11
+     }
+    },
+    {
+     "bin": "Elsewhere",
+     "n": 12,
+     "shares": {
+      "Recovered": 0.5,
+      "Still below": 0.42,
+      "Grew": 0.08
+     }
+    }
+   ]
+  },
+  {
+   "trait": "Governance",
+   "about": "Who runs the organization (asked in the 2022-2025 surveys).",
+   "p": 0.0266,
+   "tested_n": 145,
+   "bins": [
+    {
+     "bin": "nonprofit",
+     "n": 102,
+     "shares": {
+      "Recovered": 0.56,
+      "Still below": 0.35,
+      "Grew": 0.09
+     }
+    },
+    {
+     "bin": "government, university or other",
+     "n": 43,
+     "shares": {
+      "Recovered": 0.7,
+      "Still below": 0.14,
+      "Grew": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "trait": "Institution type",
+   "about": "ASTC's type for the organization.",
+   "p": 0.0446,
+   "tested_n": 145,
+   "bins": [
+    {
+     "bin": "Science center",
+     "n": 86,
+     "shares": {
+      "Recovered": 0.56,
+      "Still below": 0.29,
+      "Grew": 0.15
+     }
+    },
+    {
+     "bin": "Children's museum",
+     "n": 24,
+     "shares": {
+      "Recovered": 0.54,
+      "Still below": 0.46,
+      "Grew": 0.0
+     }
+    },
+    {
+     "bin": "Other",
+     "n": 35,
+     "shares": {
+      "Recovered": 0.74,
+      "Still below": 0.17,
+      "Grew": 0.09
+     }
+    }
+   ]
+  },
+  {
+   "trait": "Size before COVID",
+   "about": "Visitors a year, FY17-19 average.",
+   "p": 0.0509,
+   "tested_n": 145,
+   "bins": [
+    {
+     "bin": "smallest third",
+     "n": 48,
+     "shares": {
+      "Recovered": 0.52,
+      "Still below": 0.27,
+      "Grew": 0.21
+     }
+    },
+    {
+     "bin": "middle third",
+     "n": 48,
+     "shares": {
+      "Recovered": 0.69,
+      "Still below": 0.23,
+      "Grew": 0.08
+     }
+    },
+    {
+     "bin": "largest third",
+     "n": 49,
+     "shares": {
+      "Recovered": 0.59,
+      "Still below": 0.37,
+      "Grew": 0.04
+     }
+    }
+   ]
+  },
+  {
+   "trait": "Revenue",
+   "about": "FY17-19 average, 2019 dollars.",
+   "p": 0.1311,
+   "tested_n": 85,
+   "bins": [
+    {
+     "bin": "smallest third",
+     "n": 29,
+     "shares": {
+      "Recovered": 0.52,
+      "Still below": 0.28,
+      "Grew": 0.21
+     }
+    },
+    {
+     "bin": "middle third",
+     "n": 27,
+     "shares": {
+      "Recovered": 0.63,
+      "Still below": 0.33,
+      "Grew": 0.04
+     }
+    },
+    {
+     "bin": "largest third",
+     "n": 29,
+     "shares": {
+      "Recovered": 0.55,
+      "Still below": 0.41,
+      "Grew": 0.03
+     }
+    },
+    {
+     "bin": "no data",
+     "n": 60,
+     "shares": {
+      "Recovered": 0.65,
+      "Still below": 0.22,
+      "Grew": 0.13
+     }
+    }
+   ]
+  },
+  {
+   "trait": "Expenses per visitor",
+   "about": "FY17-19 average, 2019 dollars.",
+   "p": 0.3594,
+   "tested_n": 85,
+   "bins": [
+    {
+     "bin": "low third",
+     "n": 29,
+     "shares": {
+      "Recovered": 0.69,
+      "Still below": 0.21,
+      "Grew": 0.1
+     }
+    },
+    {
+     "bin": "middle third",
+     "n": 28,
+     "shares": {
+      "Recovered": 0.57,
+      "Still below": 0.32,
+      "Grew": 0.11
+     }
+    },
+    {
+     "bin": "high third",
+     "n": 28,
+     "shares": {
+      "Recovered": 0.46,
+      "Still below": 0.46,
+      "Grew": 0.07
+     }
+    },
+    {
+     "bin": "no data",
+     "n": 60,
+     "shares": {
+      "Recovered": 0.63,
+      "Still below": 0.23,
+      "Grew": 0.13
+     }
+    }
+   ]
+  }
+ ]
+}

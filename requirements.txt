@@ -1,0 +1,4 @@
+# The sandbox (what the Docker image installs). Same versions as the private project.
+streamlit==1.54.0
+plotly==6.7.0
+pandas==2.3.3

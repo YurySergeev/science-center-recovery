@@ -1,0 +1,3782 @@
+{
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "patterns": [
+  "Recovered",
+  "Still below",
+  "Grew"
+ ],
+ "default": "dtw-3-cap",
+ "distances": [
+  "dtw",
+  "euclidean"
+ ],
+ "K": [
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "cap": [
+  true,
+  false
+ ],
+ "settings": {
+  "dtw-2-cap": {
+   "distance": "dtw",
+   "K": 2,
+   "cap": true,
+   "silhouette": 0.554,
+   "ari_with_final": 0.303,
+   "groups": [
+    {
+     "label": "Grew",
+     "n": 19,
+     "late_median": 1.68,
+     "curve": {
+      "n": 19,
+      "n_year": [
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19
+      ],
+      "median": [
+       1.01,
+       0.7,
+       0.71,
+       1.43,
+       1.6,
+       1.73,
+       1.79
+      ],
+      "q25": [
+       0.99,
+       0.42,
+       0.46,
+       1.1,
+       1.37,
+       1.55,
+       1.55
+      ],
+      "q75": [
+       1.13,
+       0.85,
+       1.03,
+       1.62,
+       1.94,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 3,
+      "Still below": 0,
+      "Grew": 16
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 126,
+     "late_median": 0.99,
+     "curve": {
+      "n": 126,
+      "n_year": [
+       126,
+       126,
+       126,
+       126,
+       126,
+       126,
+       126
+      ],
+      "median": [
+       1.0,
+       0.46,
+       0.37,
+       0.81,
+       0.97,
+       0.99,
+       0.98
+      ],
+      "q25": [
+       0.97,
+       0.3,
+       0.22,
+       0.63,
+       0.8,
+       0.83,
+       0.83
+      ],
+      "q75": [
+       1.04,
+       0.67,
+       0.57,
+       0.91,
+       1.08,
+       1.07,
+       1.07
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 84,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-2-nocap": {
+   "distance": "dtw",
+   "K": 2,
+   "cap": false,
+   "silhouette": 0.779,
+   "ari_with_final": 0.133,
+   "groups": [
+    {
+     "label": "Grew",
+     "n": 7,
+     "late_median": 2.72,
+     "curve": {
+      "n": 7,
+      "n_year": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "median": [
+       1.05,
+       0.66,
+       0.46,
+       2.41,
+       2.72,
+       2.72,
+       2.72
+      ],
+      "q25": [
+       1.0,
+       0.32,
+       0.26,
+       1.5,
+       2.03,
+       2.32,
+       2.56
+      ],
+      "q75": [
+       1.35,
+       0.74,
+       1.1,
+       2.56,
+       2.87,
+       3.78,
+       3.58
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 7
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 138,
+     "late_median": 1.0,
+     "curve": {
+      "n": 138,
+      "n_year": [
+       138,
+       138,
+       138,
+       138,
+       138,
+       138,
+       138
+      ],
+      "median": [
+       1.0,
+       0.5,
+       0.39,
+       0.82,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "q25": [
+       0.97,
+       0.3,
+       0.24,
+       0.64,
+       0.82,
+       0.86,
+       0.83
+      ],
+      "q75": [
+       1.04,
+       0.69,
+       0.59,
+       0.94,
+       1.12,
+       1.11,
+       1.11
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 87,
+      "Still below": 42,
+      "Grew": 9
+     }
+    }
+   ]
+  },
+  "dtw-3-cap": {
+   "distance": "dtw",
+   "K": 3,
+   "cap": true,
+   "silhouette": 0.325,
+   "ari_with_final": 1.0,
+   "groups": [
+    {
+     "label": "Grew",
+     "n": 16,
+     "late_median": 1.73,
+     "curve": {
+      "n": 16,
+      "n_year": [
+       16,
+       16,
+       16,
+       16,
+       16,
+       16,
+       16
+      ],
+      "median": [
+       1.0,
+       0.72,
+       0.77,
+       1.44,
+       1.7,
+       1.81,
+       1.91
+      ],
+      "q25": [
+       0.98,
+       0.47,
+       0.42,
+       1.13,
+       1.42,
+       1.62,
+       1.65
+      ],
+      "q75": [
+       1.1,
+       0.85,
+       1.16,
+       1.8,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 16
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 87,
+     "late_median": 1.05,
+     "curve": {
+      "n": 87,
+      "n_year": [
+       87,
+       87,
+       87,
+       87,
+       87,
+       87,
+       87
+      ],
+      "median": [
+       1.01,
+       0.51,
+       0.47,
+       0.87,
+       1.05,
+       1.04,
+       1.04
+      ],
+      "q25": [
+       0.98,
+       0.31,
+       0.31,
+       0.76,
+       0.97,
+       0.99,
+       0.98
+      ],
+      "q75": [
+       1.05,
+       0.7,
+       0.62,
+       0.98,
+       1.14,
+       1.13,
+       1.12
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 87,
+      "Still below": 0,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 42,
+     "late_median": 0.75,
+     "curve": {
+      "n": 42,
+      "n_year": [
+       42,
+       42,
+       42,
+       42,
+       42,
+       42,
+       42
+      ],
+      "median": [
+       0.98,
+       0.36,
+       0.24,
+       0.59,
+       0.73,
+       0.77,
+       0.73
+      ],
+      "q25": [
+       0.95,
+       0.23,
+       0.09,
+       0.44,
+       0.64,
+       0.65,
+       0.64
+      ],
+      "q75": [
+       1.01,
+       0.63,
+       0.38,
+       0.76,
+       0.83,
+       0.85,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-3-nocap": {
+   "distance": "dtw",
+   "K": 3,
+   "cap": false,
+   "silhouette": 0.501,
+   "ari_with_final": 0.221,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 3,
+     "late_median": null,
+     "curve": {
+      "n": 3,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 3
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 24,
+     "late_median": 1.46,
+     "curve": {
+      "n": 24,
+      "n_year": [
+       24,
+       24,
+       24,
+       24,
+       24,
+       24,
+       24
+      ],
+      "median": [
+       1.05,
+       0.7,
+       0.73,
+       1.2,
+       1.37,
+       1.5,
+       1.5
+      ],
+      "q25": [
+       0.99,
+       0.51,
+       0.51,
+       1.02,
+       1.29,
+       1.34,
+       1.31
+      ],
+      "q75": [
+       1.12,
+       0.87,
+       0.96,
+       1.48,
+       1.62,
+       1.73,
+       1.81
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 11,
+      "Still below": 0,
+      "Grew": 13
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 118,
+     "late_median": 0.99,
+     "curve": {
+      "n": 118,
+      "n_year": [
+       118,
+       118,
+       118,
+       118,
+       118,
+       118,
+       118
+      ],
+      "median": [
+       1.0,
+       0.42,
+       0.36,
+       0.79,
+       0.96,
+       0.97,
+       0.97
+      ],
+      "q25": [
+       0.97,
+       0.29,
+       0.21,
+       0.61,
+       0.79,
+       0.83,
+       0.83
+      ],
+      "q75": [
+       1.03,
+       0.66,
+       0.56,
+       0.9,
+       1.07,
+       1.06,
+       1.05
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 76,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-4-cap": {
+   "distance": "dtw",
+   "K": 4,
+   "cap": true,
+   "silhouette": 0.302,
+   "ari_with_final": 0.712,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 8,
+     "late_median": 2.0,
+     "curve": {
+      "n": 8,
+      "n_year": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "median": [
+       1.03,
+       0.72,
+       0.64,
+       1.86,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "q25": [
+       0.98,
+       0.36,
+       0.27,
+       1.28,
+       1.88,
+       1.95,
+       1.99
+      ],
+      "q75": [
+       1.26,
+       0.81,
+       1.32,
+       2.0,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 8
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 21,
+     "late_median": 1.35,
+     "curve": {
+      "n": 21,
+      "n_year": [
+       21,
+       21,
+       21,
+       21,
+       21,
+       21,
+       21
+      ],
+      "median": [
+       1.05,
+       0.6,
+       0.66,
+       1.1,
+       1.3,
+       1.39,
+       1.44
+      ],
+      "q25": [
+       1.0,
+       0.49,
+       0.52,
+       0.89,
+       1.26,
+       1.3,
+       1.29
+      ],
+      "q75": [
+       1.11,
+       0.86,
+       0.83,
+       1.37,
+       1.42,
+       1.57,
+       1.6
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 13,
+      "Still below": 0,
+      "Grew": 8
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 77,
+     "late_median": 1.02,
+     "curve": {
+      "n": 77,
+      "n_year": [
+       77,
+       77,
+       77,
+       77,
+       77,
+       77,
+       77
+      ],
+      "median": [
+       1.01,
+       0.46,
+       0.42,
+       0.85,
+       1.02,
+       1.02,
+       1.01
+      ],
+      "q25": [
+       0.98,
+       0.31,
+       0.28,
+       0.74,
+       0.96,
+       0.96,
+       0.97
+      ],
+      "q75": [
+       1.04,
+       0.68,
+       0.59,
+       0.94,
+       1.11,
+       1.09,
+       1.07
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 74,
+      "Still below": 3,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 39,
+     "late_median": 0.74,
+     "curve": {
+      "n": 39,
+      "n_year": [
+       39,
+       39,
+       39,
+       39,
+       39,
+       39,
+       39
+      ],
+      "median": [
+       0.98,
+       0.36,
+       0.23,
+       0.58,
+       0.72,
+       0.75,
+       0.72
+      ],
+      "q25": [
+       0.94,
+       0.23,
+       0.09,
+       0.42,
+       0.62,
+       0.64,
+       0.64
+      ],
+      "q75": [
+       1.01,
+       0.62,
+       0.38,
+       0.78,
+       0.8,
+       0.83,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 39,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-4-nocap": {
+   "distance": "dtw",
+   "K": 4,
+   "cap": false,
+   "silhouette": 0.294,
+   "ari_with_final": 0.562,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 2,
+     "late_median": null,
+     "curve": {
+      "n": 2,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 2
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 6,
+     "late_median": 2.21,
+     "curve": {
+      "n": 6,
+      "n_year": [
+       6,
+       6,
+       6,
+       6,
+       6,
+       6,
+       6
+      ],
+      "median": [
+       1.03,
+       0.7,
+       1.1,
+       2.07,
+       2.11,
+       2.32,
+       2.56
+      ],
+      "q25": [
+       0.97,
+       0.47,
+       0.43,
+       1.51,
+       1.76,
+       2.02,
+       2.32
+      ],
+      "q75": [
+       1.4,
+       0.77,
+       1.4,
+       2.42,
+       2.63,
+       2.66,
+       2.71
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 6
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 81,
+     "late_median": 1.08,
+     "curve": {
+      "n": 81,
+      "n_year": [
+       81,
+       81,
+       81,
+       81,
+       81,
+       81,
+       81
+      ],
+      "median": [
+       1.01,
+       0.53,
+       0.55,
+       0.89,
+       1.09,
+       1.09,
+       1.07
+      ],
+      "q25": [
+       0.98,
+       0.34,
+       0.35,
+       0.82,
+       1.01,
+       1.01,
+       1.0
+      ],
+      "q75": [
+       1.05,
+       0.71,
+       0.65,
+       1.02,
+       1.23,
+       1.23,
+       1.25
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 73,
+      "Still below": 0,
+      "Grew": 8
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 56,
+     "late_median": 0.81,
+     "curve": {
+      "n": 56,
+      "n_year": [
+       56,
+       56,
+       56,
+       56,
+       56,
+       56,
+       56
+      ],
+      "median": [
+       0.99,
+       0.36,
+       0.26,
+       0.63,
+       0.78,
+       0.82,
+       0.82
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.13,
+       0.49,
+       0.68,
+       0.67,
+       0.67
+      ],
+      "q75": [
+       1.01,
+       0.63,
+       0.43,
+       0.79,
+       0.86,
+       0.9,
+       0.9
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 14,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-5-cap": {
+   "distance": "dtw",
+   "K": 5,
+   "cap": true,
+   "silhouette": 0.244,
+   "ari_with_final": 0.47,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 6,
+     "late_median": 2.0,
+     "curve": {
+      "n": 6,
+      "n_year": [
+       6,
+       6,
+       6,
+       6,
+       6,
+       6,
+       6
+      ],
+      "median": [
+       1.12,
+       0.55,
+       0.36,
+       2.0,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "q25": [
+       1.01,
+       0.28,
+       0.26,
+       1.8,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "q75": [
+       1.43,
+       0.76,
+       1.08,
+       2.0,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 6
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 13,
+     "late_median": 1.57,
+     "curve": {
+      "n": 13,
+      "n_year": [
+       13,
+       13,
+       13,
+       13,
+       13,
+       13,
+       13
+      ],
+      "median": [
+       1.0,
+       0.75,
+       0.71,
+       1.27,
+       1.45,
+       1.6,
+       1.6
+      ],
+      "q25": [
+       0.98,
+       0.49,
+       0.57,
+       1.05,
+       1.3,
+       1.48,
+       1.48
+      ],
+      "q75": [
+       1.06,
+       0.86,
+       0.93,
+       1.45,
+       1.6,
+       1.73,
+       1.79
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 3,
+      "Still below": 0,
+      "Grew": 10
+     }
+    },
+    {
+     "label": "Recovered A",
+     "n": 35,
+     "late_median": 1.07,
+     "curve": {
+      "n": 35,
+      "n_year": [
+       35,
+       35,
+       35,
+       35,
+       35,
+       35,
+       35
+      ],
+      "median": [
+       1.03,
+       0.66,
+       0.59,
+       0.89,
+       1.06,
+       1.07,
+       1.07
+      ],
+      "q25": [
+       1.0,
+       0.56,
+       0.49,
+       0.84,
+       0.97,
+       1.0,
+       1.0
+      ],
+      "q75": [
+       1.08,
+       0.78,
+       0.7,
+       1.01,
+       1.17,
+       1.23,
+       1.22
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 35,
+      "Still below": 0,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Recovered B",
+     "n": 56,
+     "late_median": 1.02,
+     "curve": {
+      "n": 56,
+      "n_year": [
+       56,
+       56,
+       56,
+       56,
+       56,
+       56,
+       56
+      ],
+      "median": [
+       1.0,
+       0.34,
+       0.33,
+       0.81,
+       1.02,
+       1.02,
+       1.01
+      ],
+      "q25": [
+       0.97,
+       0.28,
+       0.21,
+       0.71,
+       0.91,
+       0.96,
+       0.95
+      ],
+      "q75": [
+       1.03,
+       0.47,
+       0.45,
+       0.93,
+       1.11,
+       1.08,
+       1.07
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 49,
+      "Still below": 7,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 35,
+     "late_median": 0.71,
+     "curve": {
+      "n": 35,
+      "n_year": [
+       35,
+       35,
+       35,
+       35,
+       35,
+       35,
+       35
+      ],
+      "median": [
+       0.98,
+       0.39,
+       0.24,
+       0.58,
+       0.7,
+       0.72,
+       0.7
+      ],
+      "q25": [
+       0.95,
+       0.23,
+       0.1,
+       0.42,
+       0.59,
+       0.62,
+       0.62
+      ],
+      "q75": [
+       1.01,
+       0.64,
+       0.38,
+       0.73,
+       0.79,
+       0.81,
+       0.77
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 35,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-5-nocap": {
+   "distance": "dtw",
+   "K": 5,
+   "cap": false,
+   "silhouette": 0.309,
+   "ari_with_final": 0.707,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 2,
+     "late_median": null,
+     "curve": {
+      "n": 2,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 2
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 5,
+     "late_median": 2.27,
+     "curve": {
+      "n": 5,
+      "n_year": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ],
+      "median": [
+       1.05,
+       0.66,
+       0.93,
+       2.41,
+       2.34,
+       2.47,
+       2.68
+      ],
+      "q25": [
+       1.01,
+       0.4,
+       0.27,
+       1.73,
+       1.72,
+       2.18,
+       2.43
+      ],
+      "q75": [
+       1.51,
+       0.78,
+       1.28,
+       2.42,
+       2.72,
+       2.72,
+       2.72
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 5
+     }
+    },
+    {
+     "label": "Grew C",
+     "n": 22,
+     "late_median": 1.36,
+     "curve": {
+      "n": 22,
+      "n_year": [
+       22,
+       22,
+       22,
+       22,
+       22,
+       22,
+       22
+      ],
+      "median": [
+       1.05,
+       0.67,
+       0.66,
+       1.08,
+       1.33,
+       1.39,
+       1.41
+      ],
+      "q25": [
+       0.98,
+       0.49,
+       0.53,
+       0.88,
+       1.27,
+       1.3,
+       1.29
+      ],
+      "q75": [
+       1.11,
+       0.86,
+       0.83,
+       1.42,
+       1.47,
+       1.6,
+       1.6
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 13,
+      "Still below": 0,
+      "Grew": 9
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 77,
+     "late_median": 1.02,
+     "curve": {
+      "n": 77,
+      "n_year": [
+       77,
+       77,
+       77,
+       77,
+       77,
+       77,
+       77
+      ],
+      "median": [
+       1.01,
+       0.44,
+       0.43,
+       0.86,
+       1.02,
+       1.02,
+       1.01
+      ],
+      "q25": [
+       0.98,
+       0.3,
+       0.29,
+       0.75,
+       0.95,
+       0.96,
+       0.97
+      ],
+      "q75": [
+       1.04,
+       0.68,
+       0.59,
+       0.94,
+       1.11,
+       1.09,
+       1.07
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 74,
+      "Still below": 3,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 39,
+     "late_median": 0.74,
+     "curve": {
+      "n": 39,
+      "n_year": [
+       39,
+       39,
+       39,
+       39,
+       39,
+       39,
+       39
+      ],
+      "median": [
+       0.98,
+       0.39,
+       0.21,
+       0.58,
+       0.72,
+       0.75,
+       0.72
+      ],
+      "q25": [
+       0.94,
+       0.23,
+       0.09,
+       0.42,
+       0.62,
+       0.64,
+       0.64
+      ],
+      "q75": [
+       1.01,
+       0.64,
+       0.34,
+       0.73,
+       0.8,
+       0.83,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 39,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-6-cap": {
+   "distance": "dtw",
+   "K": 6,
+   "cap": true,
+   "silhouette": 0.172,
+   "ari_with_final": 0.404,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 6,
+     "late_median": 2.0,
+     "curve": {
+      "n": 6,
+      "n_year": [
+       6,
+       6,
+       6,
+       6,
+       6,
+       6,
+       6
+      ],
+      "median": [
+       1.12,
+       0.55,
+       0.36,
+       2.0,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "q25": [
+       1.01,
+       0.28,
+       0.26,
+       1.8,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "q75": [
+       1.43,
+       0.76,
+       1.08,
+       2.0,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 6
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 11,
+     "late_median": 1.6,
+     "curve": {
+      "n": 11,
+      "n_year": [
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11
+      ],
+      "median": [
+       1.0,
+       0.75,
+       0.83,
+       1.27,
+       1.48,
+       1.62,
+       1.67
+      ],
+      "q25": [
+       0.9,
+       0.5,
+       0.62,
+       1.03,
+       1.32,
+       1.55,
+       1.55
+      ],
+      "q75": [
+       1.03,
+       0.87,
+       1.03,
+       1.44,
+       1.64,
+       1.81,
+       1.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 1,
+      "Still below": 0,
+      "Grew": 10
+     }
+    },
+    {
+     "label": "Recovered A",
+     "n": 36,
+     "late_median": 1.08,
+     "curve": {
+      "n": 36,
+      "n_year": [
+       36,
+       36,
+       36,
+       36,
+       36,
+       36,
+       36
+      ],
+      "median": [
+       1.03,
+       0.67,
+       0.59,
+       0.89,
+       1.07,
+       1.08,
+       1.08
+      ],
+      "q25": [
+       1.0,
+       0.56,
+       0.49,
+       0.85,
+       0.99,
+       1.0,
+       1.01
+      ],
+      "q75": [
+       1.08,
+       0.79,
+       0.7,
+       1.03,
+       1.22,
+       1.29,
+       1.25
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 36,
+      "Still below": 0,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Recovered B",
+     "n": 47,
+     "late_median": 1.03,
+     "curve": {
+      "n": 47,
+      "n_year": [
+       47,
+       47,
+       47,
+       47,
+       47,
+       47,
+       47
+      ],
+      "median": [
+       1.0,
+       0.33,
+       0.32,
+       0.83,
+       1.04,
+       1.03,
+       1.02
+      ],
+      "q25": [
+       0.96,
+       0.27,
+       0.21,
+       0.73,
+       0.97,
+       0.99,
+       0.98
+      ],
+      "q75": [
+       1.03,
+       0.43,
+       0.47,
+       0.94,
+       1.13,
+       1.09,
+       1.09
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 44,
+      "Still below": 3,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below A",
+     "n": 23,
+     "late_median": 0.84,
+     "curve": {
+      "n": 23,
+      "n_year": [
+       23,
+       23,
+       23,
+       23,
+       23,
+       23,
+       23
+      ],
+      "median": [
+       1.0,
+       0.36,
+       0.39,
+       0.7,
+       0.84,
+       0.85,
+       0.83
+      ],
+      "q25": [
+       0.95,
+       0.31,
+       0.15,
+       0.57,
+       0.77,
+       0.81,
+       0.82
+      ],
+      "q75": [
+       1.03,
+       0.63,
+       0.51,
+       0.81,
+       0.87,
+       0.89,
+       0.89
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 6,
+      "Still below": 17,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below B",
+     "n": 22,
+     "late_median": 0.64,
+     "curve": {
+      "n": 22,
+      "n_year": [
+       22,
+       22,
+       22,
+       22,
+       22,
+       22,
+       22
+      ],
+      "median": [
+       0.98,
+       0.49,
+       0.25,
+       0.48,
+       0.64,
+       0.66,
+       0.65
+      ],
+      "q25": [
+       0.95,
+       0.21,
+       0.08,
+       0.38,
+       0.53,
+       0.6,
+       0.59
+      ],
+      "q75": [
+       1.01,
+       0.62,
+       0.28,
+       0.63,
+       0.71,
+       0.71,
+       0.69
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 22,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "dtw-6-nocap": {
+   "distance": "dtw",
+   "K": 6,
+   "cap": false,
+   "silhouette": 0.287,
+   "ari_with_final": 0.687,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 2,
+     "late_median": null,
+     "curve": {
+      "n": 2,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 2
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 2,
+     "late_median": null,
+     "curve": {
+      "n": 2,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 2
+     }
+    },
+    {
+     "label": "Grew C",
+     "n": 6,
+     "late_median": 1.95,
+     "curve": {
+      "n": 6,
+      "n_year": [
+       6,
+       6,
+       6,
+       6,
+       6,
+       6,
+       6
+      ],
+      "median": [
+       1.0,
+       0.7,
+       1.13,
+       1.44,
+       1.7,
+       1.85,
+       2.12
+      ],
+      "q25": [
+       0.58,
+       0.53,
+       0.45,
+       1.31,
+       1.51,
+       1.73,
+       1.89
+      ],
+      "q75": [
+       1.04,
+       0.77,
+       1.41,
+       1.66,
+       1.84,
+       2.13,
+       2.4
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 6
+     }
+    },
+    {
+     "label": "Grew D",
+     "n": 21,
+     "late_median": 1.32,
+     "curve": {
+      "n": 21,
+      "n_year": [
+       21,
+       21,
+       21,
+       21,
+       21,
+       21,
+       21
+      ],
+      "median": [
+       1.06,
+       0.57,
+       0.63,
+       1.02,
+       1.3,
+       1.34,
+       1.32
+      ],
+      "q25": [
+       1.0,
+       0.5,
+       0.49,
+       0.87,
+       1.16,
+       1.29,
+       1.25
+      ],
+      "q75": [
+       1.12,
+       0.86,
+       0.77,
+       1.25,
+       1.41,
+       1.48,
+       1.48
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 15,
+      "Still below": 0,
+      "Grew": 6
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 75,
+     "late_median": 1.02,
+     "curve": {
+      "n": 75,
+      "n_year": [
+       75,
+       75,
+       75,
+       75,
+       75,
+       75,
+       75
+      ],
+      "median": [
+       1.01,
+       0.44,
+       0.42,
+       0.85,
+       1.02,
+       1.02,
+       1.01
+      ],
+      "q25": [
+       0.98,
+       0.31,
+       0.27,
+       0.74,
+       0.96,
+       0.96,
+       0.97
+      ],
+      "q75": [
+       1.04,
+       0.69,
+       0.59,
+       0.94,
+       1.09,
+       1.08,
+       1.07
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 72,
+      "Still below": 3,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 39,
+     "late_median": 0.74,
+     "curve": {
+      "n": 39,
+      "n_year": [
+       39,
+       39,
+       39,
+       39,
+       39,
+       39,
+       39
+      ],
+      "median": [
+       0.98,
+       0.36,
+       0.23,
+       0.58,
+       0.72,
+       0.75,
+       0.72
+      ],
+      "q25": [
+       0.94,
+       0.23,
+       0.09,
+       0.42,
+       0.62,
+       0.64,
+       0.64
+      ],
+      "q75": [
+       1.01,
+       0.62,
+       0.38,
+       0.78,
+       0.8,
+       0.83,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 39,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-2-cap": {
+   "distance": "euclidean",
+   "K": 2,
+   "cap": true,
+   "silhouette": 0.508,
+   "ari_with_final": 0.27,
+   "groups": [
+    {
+     "label": "Grew",
+     "n": 22,
+     "late_median": 1.64,
+     "curve": {
+      "n": 22,
+      "n_year": [
+       22,
+       22,
+       22,
+       22,
+       22,
+       22,
+       22
+      ],
+      "median": [
+       1.03,
+       0.72,
+       0.76,
+       1.4,
+       1.53,
+       1.65,
+       1.7
+      ],
+      "q25": [
+       0.98,
+       0.45,
+       0.49,
+       1.1,
+       1.31,
+       1.48,
+       1.37
+      ],
+      "q75": [
+       1.1,
+       0.9,
+       1.03,
+       1.63,
+       1.88,
+       1.99,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 6,
+      "Still below": 0,
+      "Grew": 16
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 123,
+     "late_median": 0.99,
+     "curve": {
+      "n": 123,
+      "n_year": [
+       123,
+       123,
+       123,
+       123,
+       123,
+       123,
+       123
+      ],
+      "median": [
+       1.0,
+       0.44,
+       0.37,
+       0.8,
+       0.96,
+       0.98,
+       0.98
+      ],
+      "q25": [
+       0.97,
+       0.29,
+       0.21,
+       0.63,
+       0.79,
+       0.83,
+       0.83
+      ],
+      "q75": [
+       1.03,
+       0.66,
+       0.56,
+       0.9,
+       1.08,
+       1.07,
+       1.06
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 81,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-2-nocap": {
+   "distance": "euclidean",
+   "K": 2,
+   "cap": false,
+   "silhouette": 0.756,
+   "ari_with_final": 0.133,
+   "groups": [
+    {
+     "label": "Grew",
+     "n": 7,
+     "late_median": 2.72,
+     "curve": {
+      "n": 7,
+      "n_year": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "median": [
+       1.05,
+       0.66,
+       0.46,
+       2.41,
+       2.72,
+       2.72,
+       2.72
+      ],
+      "q25": [
+       1.0,
+       0.32,
+       0.26,
+       1.5,
+       2.03,
+       2.32,
+       2.56
+      ],
+      "q75": [
+       1.35,
+       0.74,
+       1.1,
+       2.56,
+       2.87,
+       3.78,
+       3.58
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 7
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 138,
+     "late_median": 1.0,
+     "curve": {
+      "n": 138,
+      "n_year": [
+       138,
+       138,
+       138,
+       138,
+       138,
+       138,
+       138
+      ],
+      "median": [
+       1.0,
+       0.5,
+       0.39,
+       0.82,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "q25": [
+       0.97,
+       0.3,
+       0.24,
+       0.64,
+       0.82,
+       0.86,
+       0.83
+      ],
+      "q75": [
+       1.04,
+       0.69,
+       0.59,
+       0.94,
+       1.12,
+       1.11,
+       1.11
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 87,
+      "Still below": 42,
+      "Grew": 9
+     }
+    }
+   ]
+  },
+  "euclidean-3-cap": {
+   "distance": "euclidean",
+   "K": 3,
+   "cap": true,
+   "silhouette": 0.274,
+   "ari_with_final": 0.716,
+   "groups": [
+    {
+     "label": "Grew",
+     "n": 15,
+     "late_median": 1.77,
+     "curve": {
+      "n": 15,
+      "n_year": [
+       15,
+       15,
+       15,
+       15,
+       15,
+       15,
+       15
+      ],
+      "median": [
+       1.0,
+       0.75,
+       0.83,
+       1.48,
+       1.72,
+       1.89,
+       1.97
+      ],
+      "q25": [
+       0.98,
+       0.5,
+       0.38,
+       1.21,
+       1.51,
+       1.65,
+       1.64
+      ],
+      "q75": [
+       1.05,
+       0.85,
+       1.2,
+       1.86,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 1,
+      "Still below": 0,
+      "Grew": 14
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 78,
+     "late_median": 1.07,
+     "curve": {
+      "n": 78,
+      "n_year": [
+       78,
+       78,
+       78,
+       78,
+       78,
+       78,
+       78
+      ],
+      "median": [
+       1.01,
+       0.48,
+       0.49,
+       0.89,
+       1.07,
+       1.06,
+       1.05
+      ],
+      "q25": [
+       0.98,
+       0.31,
+       0.35,
+       0.8,
+       1.0,
+       1.0,
+       0.99
+      ],
+      "q75": [
+       1.05,
+       0.7,
+       0.63,
+       1.0,
+       1.17,
+       1.18,
+       1.13
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 76,
+      "Still below": 0,
+      "Grew": 2
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 52,
+     "late_median": 0.78,
+     "curve": {
+      "n": 52,
+      "n_year": [
+       52,
+       52,
+       52,
+       52,
+       52,
+       52,
+       52
+      ],
+      "median": [
+       0.98,
+       0.37,
+       0.25,
+       0.6,
+       0.77,
+       0.81,
+       0.77
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.13,
+       0.48,
+       0.68,
+       0.66,
+       0.66
+      ],
+      "q75": [
+       1.02,
+       0.63,
+       0.4,
+       0.74,
+       0.84,
+       0.89,
+       0.88
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 10,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-3-nocap": {
+   "distance": "euclidean",
+   "K": 3,
+   "cap": false,
+   "silhouette": 0.437,
+   "ari_with_final": 0.214,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 4,
+     "late_median": null,
+     "curve": {
+      "n": 4,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 4
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 24,
+     "late_median": 1.41,
+     "curve": {
+      "n": 24,
+      "n_year": [
+       24,
+       24,
+       24,
+       24,
+       24,
+       24,
+       24
+      ],
+      "median": [
+       1.05,
+       0.63,
+       0.69,
+       1.13,
+       1.33,
+       1.48,
+       1.46
+      ],
+      "q25": [
+       0.99,
+       0.47,
+       0.51,
+       0.99,
+       1.29,
+       1.33,
+       1.3
+      ],
+      "q75": [
+       1.11,
+       0.84,
+       0.92,
+       1.46,
+       1.58,
+       1.69,
+       1.74
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 12,
+      "Still below": 0,
+      "Grew": 12
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 117,
+     "late_median": 0.98,
+     "curve": {
+      "n": 117,
+      "n_year": [
+       117,
+       117,
+       117,
+       117,
+       117,
+       117,
+       117
+      ],
+      "median": [
+       1.0,
+       0.42,
+       0.36,
+       0.79,
+       0.95,
+       0.96,
+       0.97
+      ],
+      "q25": [
+       0.96,
+       0.29,
+       0.21,
+       0.61,
+       0.79,
+       0.83,
+       0.83
+      ],
+      "q75": [
+       1.03,
+       0.66,
+       0.56,
+       0.9,
+       1.07,
+       1.06,
+       1.05
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 75,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-4-cap": {
+   "distance": "euclidean",
+   "K": 4,
+   "cap": true,
+   "silhouette": 0.268,
+   "ari_with_final": 0.574,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 11,
+     "late_median": 1.94,
+     "curve": {
+      "n": 11,
+      "n_year": [
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11
+      ],
+      "median": [
+       1.0,
+       0.7,
+       0.93,
+       1.52,
+       1.88,
+       2.0,
+       2.0
+      ],
+      "q25": [
+       0.89,
+       0.46,
+       0.36,
+       1.44,
+       1.64,
+       1.7,
+       1.82
+      ],
+      "q75": [
+       1.12,
+       0.81,
+       1.31,
+       2.0,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 11
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 17,
+     "late_median": 1.34,
+     "curve": {
+      "n": 17,
+      "n_year": [
+       17,
+       17,
+       17,
+       17,
+       17,
+       17,
+       17
+      ],
+      "median": [
+       1.06,
+       0.57,
+       0.63,
+       1.05,
+       1.3,
+       1.35,
+       1.32
+      ],
+      "q25": [
+       1.0,
+       0.43,
+       0.49,
+       0.87,
+       1.26,
+       1.3,
+       1.29
+      ],
+      "q75": [
+       1.11,
+       0.86,
+       0.76,
+       1.15,
+       1.41,
+       1.48,
+       1.48
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 12,
+      "Still below": 0,
+      "Grew": 5
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 82,
+     "late_median": 1.02,
+     "curve": {
+      "n": 82,
+      "n_year": [
+       82,
+       82,
+       82,
+       82,
+       82,
+       82,
+       82
+      ],
+      "median": [
+       1.01,
+       0.39,
+       0.44,
+       0.85,
+       1.02,
+       1.01,
+       1.01
+      ],
+      "q25": [
+       0.98,
+       0.3,
+       0.3,
+       0.76,
+       0.94,
+       0.96,
+       0.95
+      ],
+      "q75": [
+       1.04,
+       0.67,
+       0.59,
+       0.93,
+       1.1,
+       1.09,
+       1.07
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 73,
+      "Still below": 9,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 35,
+     "late_median": 0.71,
+     "curve": {
+      "n": 35,
+      "n_year": [
+       35,
+       35,
+       35,
+       35,
+       35,
+       35,
+       35
+      ],
+      "median": [
+       0.98,
+       0.57,
+       0.18,
+       0.54,
+       0.7,
+       0.75,
+       0.71
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.07,
+       0.4,
+       0.59,
+       0.62,
+       0.62
+      ],
+      "q75": [
+       1.01,
+       0.66,
+       0.28,
+       0.61,
+       0.77,
+       0.83,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 2,
+      "Still below": 33,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-4-nocap": {
+   "distance": "euclidean",
+   "K": 4,
+   "cap": false,
+   "silhouette": 0.27,
+   "ari_with_final": 0.675,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 3,
+     "late_median": null,
+     "curve": {
+      "n": 3,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 3
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 9,
+     "late_median": 1.94,
+     "curve": {
+      "n": 9,
+      "n_year": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       9
+      ],
+      "median": [
+       1.0,
+       0.78,
+       1.12,
+       1.49,
+       1.72,
+       1.89,
+       1.97
+      ],
+      "q25": [
+       0.81,
+       0.66,
+       0.91,
+       1.43,
+       1.6,
+       1.67,
+       1.6
+      ],
+      "q75": [
+       1.05,
+       0.91,
+       1.34,
+       1.73,
+       1.88,
+       2.18,
+       2.43
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 9
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 80,
+     "late_median": 1.07,
+     "curve": {
+      "n": 80,
+      "n_year": [
+       80,
+       80,
+       80,
+       80,
+       80,
+       80,
+       80
+      ],
+      "median": [
+       1.01,
+       0.5,
+       0.5,
+       0.89,
+       1.08,
+       1.07,
+       1.05
+      ],
+      "q25": [
+       0.98,
+       0.32,
+       0.35,
+       0.82,
+       1.01,
+       1.0,
+       0.99
+      ],
+      "q75": [
+       1.05,
+       0.7,
+       0.63,
+       1.02,
+       1.18,
+       1.2,
+       1.18
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 76,
+      "Still below": 0,
+      "Grew": 4
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 53,
+     "late_median": 0.78,
+     "curve": {
+      "n": 53,
+      "n_year": [
+       53,
+       53,
+       53,
+       53,
+       53,
+       53,
+       53
+      ],
+      "median": [
+       0.98,
+       0.36,
+       0.25,
+       0.6,
+       0.78,
+       0.82,
+       0.78
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.13,
+       0.49,
+       0.68,
+       0.66,
+       0.66
+      ],
+      "q75": [
+       1.02,
+       0.63,
+       0.39,
+       0.73,
+       0.84,
+       0.89,
+       0.89
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 11,
+      "Still below": 42,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-5-cap": {
+   "distance": "euclidean",
+   "K": 5,
+   "cap": true,
+   "silhouette": 0.195,
+   "ari_with_final": 0.416,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 10,
+     "late_median": 1.97,
+     "curve": {
+      "n": 10,
+      "n_year": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "median": [
+       1.0,
+       0.72,
+       1.02,
+       1.62,
+       1.94,
+       1.98,
+       2.0
+      ],
+      "q25": [
+       0.85,
+       0.43,
+       0.32,
+       1.46,
+       1.68,
+       1.69,
+       1.75
+      ],
+      "q75": [
+       1.15,
+       0.82,
+       1.32,
+       2.0,
+       2.0,
+       2.0,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 10
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 7,
+     "late_median": 1.56,
+     "curve": {
+      "n": 7,
+      "n_year": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "median": [
+       1.01,
+       0.66,
+       0.66,
+       1.15,
+       1.41,
+       1.62,
+       1.73
+      ],
+      "q25": [
+       0.99,
+       0.45,
+       0.52,
+       1.03,
+       1.32,
+       1.41,
+       1.41
+      ],
+      "q75": [
+       1.05,
+       0.83,
+       0.75,
+       1.32,
+       1.46,
+       1.81,
+       1.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 2,
+      "Still below": 0,
+      "Grew": 5
+     }
+    },
+    {
+     "label": "Recovered A",
+     "n": 42,
+     "late_median": 1.07,
+     "curve": {
+      "n": 42,
+      "n_year": [
+       42,
+       42,
+       42,
+       42,
+       42,
+       42,
+       42
+      ],
+      "median": [
+       1.03,
+       0.7,
+       0.56,
+       0.87,
+       1.06,
+       1.07,
+       1.06
+      ],
+      "q25": [
+       0.99,
+       0.6,
+       0.39,
+       0.79,
+       0.97,
+       0.99,
+       1.0
+      ],
+      "q75": [
+       1.1,
+       0.8,
+       0.69,
+       1.0,
+       1.2,
+       1.23,
+       1.24
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 41,
+      "Still below": 0,
+      "Grew": 1
+     }
+    },
+    {
+     "label": "Recovered B",
+     "n": 51,
+     "late_median": 1.01,
+     "curve": {
+      "n": 51,
+      "n_year": [
+       51,
+       51,
+       51,
+       51,
+       51,
+       51,
+       51
+      ],
+      "median": [
+       1.0,
+       0.31,
+       0.42,
+       0.83,
+       1.01,
+       1.01,
+       0.99
+      ],
+      "q25": [
+       0.97,
+       0.27,
+       0.29,
+       0.76,
+       0.89,
+       0.93,
+       0.91
+      ],
+      "q75": [
+       1.03,
+       0.37,
+       0.56,
+       0.93,
+       1.11,
+       1.08,
+       1.06
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 42,
+      "Still below": 9,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 35,
+     "late_median": 0.71,
+     "curve": {
+      "n": 35,
+      "n_year": [
+       35,
+       35,
+       35,
+       35,
+       35,
+       35,
+       35
+      ],
+      "median": [
+       0.98,
+       0.57,
+       0.18,
+       0.54,
+       0.7,
+       0.75,
+       0.71
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.07,
+       0.4,
+       0.59,
+       0.62,
+       0.62
+      ],
+      "q75": [
+       1.01,
+       0.66,
+       0.28,
+       0.61,
+       0.77,
+       0.83,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 2,
+      "Still below": 33,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-5-nocap": {
+   "distance": "euclidean",
+   "K": 5,
+   "cap": false,
+   "silhouette": 0.277,
+   "ari_with_final": 0.811,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 1,
+     "late_median": null,
+     "curve": {
+      "n": 1,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 1
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 3,
+     "late_median": null,
+     "curve": {
+      "n": 3,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 3
+     }
+    },
+    {
+     "label": "Grew C",
+     "n": 10,
+     "late_median": 1.69,
+     "curve": {
+      "n": 10,
+      "n_year": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10
+      ],
+      "median": [
+       1.0,
+       0.76,
+       0.92,
+       1.44,
+       1.64,
+       1.73,
+       1.8
+      ],
+      "q25": [
+       0.86,
+       0.55,
+       0.63,
+       1.18,
+       1.48,
+       1.63,
+       1.62
+      ],
+      "q75": [
+       1.04,
+       0.83,
+       1.28,
+       1.51,
+       1.83,
+       1.95,
+       2.2
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 10
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 85,
+     "late_median": 1.06,
+     "curve": {
+      "n": 85,
+      "n_year": [
+       85,
+       85,
+       85,
+       85,
+       85,
+       85,
+       85
+      ],
+      "median": [
+       1.01,
+       0.46,
+       0.47,
+       0.89,
+       1.07,
+       1.06,
+       1.05
+      ],
+      "q25": [
+       0.98,
+       0.31,
+       0.34,
+       0.79,
+       0.99,
+       0.99,
+       0.99
+      ],
+      "q75": [
+       1.05,
+       0.7,
+       0.62,
+       0.99,
+       1.16,
+       1.16,
+       1.13
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 82,
+      "Still below": 1,
+      "Grew": 2
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 46,
+     "late_median": 0.76,
+     "curve": {
+      "n": 46,
+      "n_year": [
+       46,
+       46,
+       46,
+       46,
+       46,
+       46,
+       46
+      ],
+      "median": [
+       0.99,
+       0.39,
+       0.24,
+       0.59,
+       0.74,
+       0.79,
+       0.75
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.1,
+       0.46,
+       0.66,
+       0.66,
+       0.66
+      ],
+      "q75": [
+       1.02,
+       0.63,
+       0.38,
+       0.72,
+       0.83,
+       0.88,
+       0.85
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 5,
+      "Still below": 41,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-6-cap": {
+   "distance": "euclidean",
+   "K": 6,
+   "cap": true,
+   "silhouette": 0.224,
+   "ari_with_final": 0.356,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 4,
+     "late_median": null,
+     "curve": {
+      "n": 4,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 4
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 7,
+     "late_median": 1.77,
+     "curve": {
+      "n": 7,
+      "n_year": [
+       7,
+       7,
+       7,
+       7,
+       7,
+       7,
+       7
+      ],
+      "median": [
+       1.0,
+       0.75,
+       1.28,
+       1.49,
+       1.67,
+       1.73,
+       1.97
+      ],
+      "q25": [
+       0.63,
+       0.59,
+       1.03,
+       1.44,
+       1.59,
+       1.64,
+       1.64
+      ],
+      "q75": [
+       1.03,
+       0.92,
+       1.39,
+       1.76,
+       1.8,
+       1.98,
+       2.0
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 7
+     }
+    },
+    {
+     "label": "Grew C",
+     "n": 18,
+     "late_median": 1.33,
+     "curve": {
+      "n": 18,
+      "n_year": [
+       18,
+       18,
+       18,
+       18,
+       18,
+       18,
+       18
+      ],
+      "median": [
+       1.05,
+       0.57,
+       0.6,
+       1.04,
+       1.3,
+       1.35,
+       1.32
+      ],
+      "q25": [
+       1.0,
+       0.45,
+       0.48,
+       0.88,
+       1.22,
+       1.29,
+       1.26
+      ],
+      "q75": [
+       1.11,
+       0.85,
+       0.75,
+       1.14,
+       1.39,
+       1.48,
+       1.47
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 13,
+      "Still below": 0,
+      "Grew": 5
+     }
+    },
+    {
+     "label": "Recovered A",
+     "n": 34,
+     "late_median": 1.01,
+     "curve": {
+      "n": 34,
+      "n_year": [
+       34,
+       34,
+       34,
+       34,
+       34,
+       34,
+       34
+      ],
+      "median": [
+       1.01,
+       0.7,
+       0.52,
+       0.84,
+       1.0,
+       1.02,
+       1.02
+      ],
+      "q25": [
+       0.98,
+       0.63,
+       0.33,
+       0.73,
+       0.94,
+       0.96,
+       0.96
+      ],
+      "q75": [
+       1.05,
+       0.8,
+       0.63,
+       0.93,
+       1.07,
+       1.07,
+       1.07
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 34,
+      "Still below": 0,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Recovered B",
+     "n": 48,
+     "late_median": 1.02,
+     "curve": {
+      "n": 48,
+      "n_year": [
+       48,
+       48,
+       48,
+       48,
+       48,
+       48,
+       48
+      ],
+      "median": [
+       1.0,
+       0.31,
+       0.42,
+       0.86,
+       1.03,
+       1.01,
+       1.0
+      ],
+      "q25": [
+       0.97,
+       0.26,
+       0.29,
+       0.77,
+       0.91,
+       0.94,
+       0.91
+      ],
+      "q75": [
+       1.03,
+       0.36,
+       0.56,
+       0.93,
+       1.12,
+       1.09,
+       1.06
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 39,
+      "Still below": 9,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 34,
+     "late_median": 0.71,
+     "curve": {
+      "n": 34,
+      "n_year": [
+       34,
+       34,
+       34,
+       34,
+       34,
+       34,
+       34
+      ],
+      "median": [
+       0.98,
+       0.57,
+       0.19,
+       0.53,
+       0.7,
+       0.73,
+       0.71
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.07,
+       0.4,
+       0.58,
+       0.61,
+       0.61
+      ],
+      "q75": [
+       1.01,
+       0.65,
+       0.28,
+       0.62,
+       0.75,
+       0.83,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 1,
+      "Still below": 33,
+      "Grew": 0
+     }
+    }
+   ]
+  },
+  "euclidean-6-nocap": {
+   "distance": "euclidean",
+   "K": 6,
+   "cap": false,
+   "silhouette": 0.293,
+   "ari_with_final": 0.613,
+   "groups": [
+    {
+     "label": "Grew A",
+     "n": 1,
+     "late_median": null,
+     "curve": {
+      "n": 1,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 1
+     }
+    },
+    {
+     "label": "Grew B",
+     "n": 1,
+     "late_median": null,
+     "curve": {
+      "n": 1,
+      "suppressed": true
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 1
+     }
+    },
+    {
+     "label": "Grew C",
+     "n": 5,
+     "late_median": 2.27,
+     "curve": {
+      "n": 5,
+      "n_year": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       5,
+       5
+      ],
+      "median": [
+       1.05,
+       0.66,
+       0.93,
+       2.41,
+       2.34,
+       2.47,
+       2.68
+      ],
+      "q25": [
+       1.01,
+       0.4,
+       0.27,
+       1.73,
+       1.72,
+       2.18,
+       2.43
+      ],
+      "q75": [
+       1.51,
+       0.78,
+       1.28,
+       2.42,
+       2.72,
+       2.72,
+       2.72
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 0,
+      "Still below": 0,
+      "Grew": 5
+     }
+    },
+    {
+     "label": "Grew D",
+     "n": 17,
+     "late_median": 1.43,
+     "curve": {
+      "n": 17,
+      "n_year": [
+       17,
+       17,
+       17,
+       17,
+       17,
+       17,
+       17
+      ],
+      "median": [
+       1.0,
+       0.76,
+       0.76,
+       1.15,
+       1.41,
+       1.48,
+       1.48
+      ],
+      "q25": [
+       0.98,
+       0.51,
+       0.63,
+       1.02,
+       1.26,
+       1.35,
+       1.32
+      ],
+      "q75": [
+       1.07,
+       0.91,
+       0.91,
+       1.45,
+       1.57,
+       1.62,
+       1.67
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 8,
+      "Still below": 0,
+      "Grew": 9
+     }
+    },
+    {
+     "label": "Recovered",
+     "n": 86,
+     "late_median": 1.02,
+     "curve": {
+      "n": 86,
+      "n_year": [
+       86,
+       86,
+       86,
+       86,
+       86,
+       86,
+       86
+      ],
+      "median": [
+       1.01,
+       0.39,
+       0.44,
+       0.86,
+       1.02,
+       1.02,
+       1.01
+      ],
+      "q25": [
+       0.98,
+       0.3,
+       0.32,
+       0.76,
+       0.94,
+       0.96,
+       0.96
+      ],
+      "q75": [
+       1.04,
+       0.66,
+       0.59,
+       0.94,
+       1.12,
+       1.09,
+       1.09
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 77,
+      "Still below": 9,
+      "Grew": 0
+     }
+    },
+    {
+     "label": "Still below",
+     "n": 35,
+     "late_median": 0.71,
+     "curve": {
+      "n": 35,
+      "n_year": [
+       35,
+       35,
+       35,
+       35,
+       35,
+       35,
+       35
+      ],
+      "median": [
+       0.98,
+       0.57,
+       0.18,
+       0.54,
+       0.7,
+       0.75,
+       0.71
+      ],
+      "q25": [
+       0.95,
+       0.24,
+       0.07,
+       0.4,
+       0.59,
+       0.62,
+       0.62
+      ],
+      "q75": [
+       1.01,
+       0.66,
+       0.28,
+       0.61,
+       0.77,
+       0.83,
+       0.83
+      ],
+      "suppressed": false
+     },
+     "composition": {
+      "Recovered": 2,
+      "Still below": 33,
+      "Grew": 0
+     }
+    }
+   ]
+  }
+ }
+}

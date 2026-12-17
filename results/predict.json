@@ -1,0 +1,1415 @@
+{
+ "patterns": [
+  "Recovered",
+  "Still below",
+  "Grew"
+ ],
+ "models": [
+  "decision tree",
+  "random forest",
+  "LightGBM"
+ ],
+ "traits": {
+  "size": "Visitors a year before COVID (FY17-19 average) and ASTC exhibit-space group",
+  "money": "Revenue, earned-income share, expenses and revenue per visitor (FY17-19, 2019 dollars), and whether they are known",
+  "region": "US, Europe or elsewhere",
+  "institution type": "Science center, children's museum or other",
+  "governance": "Nonprofit, government, university or other",
+  "fiscal-year end": "Whether the fiscal year ends in December or June"
+ },
+ "left_out": [
+  "none",
+  "size",
+  "money",
+  "region",
+  "institution type",
+  "governance",
+  "fiscal-year end"
+ ],
+ "default": "LightGBM|none",
+ "reference": {
+  "always Recovered": {
+   "macro_f1": 0.25,
+   "macro_f1_sd": 0.004,
+   "auc": 0.5,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.75,
+    "Still below": 0.0,
+    "Grew": 0.0
+   }
+  },
+  "chance": {
+   "macro_f1": 0.327,
+   "macro_f1_sd": 0.006,
+   "auc": 0.5,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.597,
+    "Still below": 0.283,
+    "Grew": 0.1
+   }
+  }
+ },
+ "runs": {
+  "decision tree|none": {
+   "model": "decision tree",
+   "left_out": "none",
+   "macro_f1": 0.411,
+   "macro_f1_sd": 0.084,
+   "auc": 0.636,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.477,
+    "Still below": 0.483,
+    "Grew": 0.271
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      42,
+      20,
+      25
+     ],
+     [
+      16,
+      15,
+      11
+     ],
+     [
+      7,
+      3,
+      6
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "governance": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "institution type": {
+     "Recovered": 0.014,
+     "Still below": 0.004,
+     "Grew": 0.018
+    },
+    "money": {
+     "Recovered": 0.103,
+     "Still below": 0.064,
+     "Grew": 0.045
+    },
+    "region": {
+     "Recovered": 0.077,
+     "Still below": 0.158,
+     "Grew": 0.087
+    },
+    "size": {
+     "Recovered": 0.097,
+     "Still below": 0.089,
+     "Grew": 0.185
+    }
+   }
+  },
+  "decision tree|size": {
+   "model": "decision tree",
+   "left_out": "size",
+   "macro_f1": 0.394,
+   "macro_f1_sd": 0.089,
+   "auc": 0.63,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.535,
+    "Still below": 0.447,
+    "Grew": 0.201
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      41,
+      20,
+      26
+     ],
+     [
+      6,
+      23,
+      13
+     ],
+     [
+      5,
+      7,
+      4
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.003,
+     "Still below": 0.003,
+     "Grew": 0.0
+    },
+    "governance": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "institution type": {
+     "Recovered": 0.008,
+     "Still below": 0.088,
+     "Grew": 0.09
+    },
+    "money": {
+     "Recovered": 0.246,
+     "Still below": 0.277,
+     "Grew": 0.311
+    },
+    "region": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    }
+   }
+  },
+  "decision tree|money": {
+   "model": "decision tree",
+   "left_out": "money",
+   "macro_f1": 0.389,
+   "macro_f1_sd": 0.088,
+   "auc": 0.622,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.407,
+    "Still below": 0.477,
+    "Grew": 0.284
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      31,
+      31,
+      25
+     ],
+     [
+      10,
+      23,
+      9
+     ],
+     [
+      5,
+      4,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.005,
+     "Still below": 0.003,
+     "Grew": 0.008
+    },
+    "governance": {
+     "Recovered": 0.016,
+     "Still below": 0.016,
+     "Grew": 0.0
+    },
+    "institution type": {
+     "Recovered": 0.013,
+     "Still below": 0.006,
+     "Grew": 0.019
+    },
+    "region": {
+     "Recovered": 0.073,
+     "Still below": 0.157,
+     "Grew": 0.104
+    },
+    "size": {
+     "Recovered": 0.13,
+     "Still below": 0.142,
+     "Grew": 0.24
+    }
+   }
+  },
+  "decision tree|region": {
+   "model": "decision tree",
+   "left_out": "region",
+   "macro_f1": 0.37,
+   "macro_f1_sd": 0.096,
+   "auc": 0.605,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.44,
+    "Still below": 0.374,
+    "Grew": 0.296
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      40,
+      17,
+      30
+     ],
+     [
+      16,
+      14,
+      12
+     ],
+     [
+      7,
+      3,
+      6
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "governance": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "institution type": {
+     "Recovered": 0.003,
+     "Still below": 0.053,
+     "Grew": 0.053
+    },
+    "money": {
+     "Recovered": 0.153,
+     "Still below": 0.286,
+     "Grew": 0.189
+    },
+    "size": {
+     "Recovered": 0.095,
+     "Still below": 0.132,
+     "Grew": 0.177
+    }
+   }
+  },
+  "decision tree|institution type": {
+   "model": "decision tree",
+   "left_out": "institution type",
+   "macro_f1": 0.405,
+   "macro_f1_sd": 0.077,
+   "auc": 0.65,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.475,
+    "Still below": 0.479,
+    "Grew": 0.263
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      44,
+      26,
+      17
+     ],
+     [
+      12,
+      26,
+      4
+     ],
+     [
+      5,
+      5,
+      6
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "governance": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "money": {
+     "Recovered": 0.106,
+     "Still below": 0.063,
+     "Grew": 0.056
+    },
+    "region": {
+     "Recovered": 0.077,
+     "Still below": 0.158,
+     "Grew": 0.087
+    },
+    "size": {
+     "Recovered": 0.088,
+     "Still below": 0.092,
+     "Grew": 0.18
+    }
+   }
+  },
+  "decision tree|governance": {
+   "model": "decision tree",
+   "left_out": "governance",
+   "macro_f1": 0.403,
+   "macro_f1_sd": 0.074,
+   "auc": 0.633,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.453,
+    "Still below": 0.476,
+    "Grew": 0.279
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      40,
+      24,
+      23
+     ],
+     [
+      16,
+      16,
+      10
+     ],
+     [
+      7,
+      3,
+      6
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "institution type": {
+     "Recovered": 0.014,
+     "Still below": 0.004,
+     "Grew": 0.018
+    },
+    "money": {
+     "Recovered": 0.103,
+     "Still below": 0.064,
+     "Grew": 0.045
+    },
+    "region": {
+     "Recovered": 0.077,
+     "Still below": 0.158,
+     "Grew": 0.087
+    },
+    "size": {
+     "Recovered": 0.097,
+     "Still below": 0.089,
+     "Grew": 0.185
+    }
+   }
+  },
+  "decision tree|fiscal-year end": {
+   "model": "decision tree",
+   "left_out": "fiscal-year end",
+   "macro_f1": 0.41,
+   "macro_f1_sd": 0.079,
+   "auc": 0.638,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.484,
+    "Still below": 0.475,
+    "Grew": 0.271
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      42,
+      20,
+      25
+     ],
+     [
+      16,
+      15,
+      11
+     ],
+     [
+      7,
+      3,
+      6
+     ]
+    ]
+   },
+   "shap": {
+    "governance": {
+     "Recovered": 0.0,
+     "Still below": 0.0,
+     "Grew": 0.0
+    },
+    "institution type": {
+     "Recovered": 0.014,
+     "Still below": 0.004,
+     "Grew": 0.018
+    },
+    "money": {
+     "Recovered": 0.103,
+     "Still below": 0.064,
+     "Grew": 0.045
+    },
+    "region": {
+     "Recovered": 0.077,
+     "Still below": 0.158,
+     "Grew": 0.087
+    },
+    "size": {
+     "Recovered": 0.097,
+     "Still below": 0.089,
+     "Grew": 0.185
+    }
+   }
+  },
+  "random forest|none": {
+   "model": "random forest",
+   "left_out": "none",
+   "macro_f1": 0.459,
+   "macro_f1_sd": 0.085,
+   "auc": 0.686,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.587,
+    "Still below": 0.517,
+    "Grew": 0.273
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      38,
+      27,
+      22
+     ],
+     [
+      10,
+      25,
+      7
+     ],
+     [
+      6,
+      3,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.015,
+     "Still below": 0.015,
+     "Grew": 0.008
+    },
+    "governance": {
+     "Recovered": 0.016,
+     "Still below": 0.043,
+     "Grew": 0.041
+    },
+    "institution type": {
+     "Recovered": 0.028,
+     "Still below": 0.036,
+     "Grew": 0.05
+    },
+    "money": {
+     "Recovered": 0.11,
+     "Still below": 0.12,
+     "Grew": 0.108
+    },
+    "region": {
+     "Recovered": 0.047,
+     "Still below": 0.068,
+     "Grew": 0.025
+    },
+    "size": {
+     "Recovered": 0.062,
+     "Still below": 0.059,
+     "Grew": 0.101
+    }
+   }
+  },
+  "random forest|size": {
+   "model": "random forest",
+   "left_out": "size",
+   "macro_f1": 0.427,
+   "macro_f1_sd": 0.093,
+   "auc": 0.673,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.575,
+    "Still below": 0.511,
+    "Grew": 0.196
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      41,
+      22,
+      24
+     ],
+     [
+      7,
+      23,
+      12
+     ],
+     [
+      5,
+      6,
+      5
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.018,
+     "Still below": 0.02,
+     "Grew": 0.009
+    },
+    "governance": {
+     "Recovered": 0.022,
+     "Still below": 0.051,
+     "Grew": 0.044
+    },
+    "institution type": {
+     "Recovered": 0.03,
+     "Still below": 0.044,
+     "Grew": 0.069
+    },
+    "money": {
+     "Recovered": 0.127,
+     "Still below": 0.131,
+     "Grew": 0.147
+    },
+    "region": {
+     "Recovered": 0.061,
+     "Still below": 0.069,
+     "Grew": 0.013
+    }
+   }
+  },
+  "random forest|money": {
+   "model": "random forest",
+   "left_out": "money",
+   "macro_f1": 0.431,
+   "macro_f1_sd": 0.083,
+   "auc": 0.664,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.536,
+    "Still below": 0.475,
+    "Grew": 0.283
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      42,
+      31,
+      14
+     ],
+     [
+      8,
+      27,
+      7
+     ],
+     [
+      6,
+      4,
+      6
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.035,
+     "Still below": 0.031,
+     "Grew": 0.012
+    },
+    "governance": {
+     "Recovered": 0.022,
+     "Still below": 0.052,
+     "Grew": 0.055
+    },
+    "institution type": {
+     "Recovered": 0.033,
+     "Still below": 0.04,
+     "Grew": 0.048
+    },
+    "region": {
+     "Recovered": 0.047,
+     "Still below": 0.09,
+     "Grew": 0.049
+    },
+    "size": {
+     "Recovered": 0.083,
+     "Still below": 0.079,
+     "Grew": 0.145
+    }
+   }
+  },
+  "random forest|region": {
+   "model": "random forest",
+   "left_out": "region",
+   "macro_f1": 0.401,
+   "macro_f1_sd": 0.09,
+   "auc": 0.657,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.529,
+    "Still below": 0.433,
+    "Grew": 0.243
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      38,
+      23,
+      26
+     ],
+     [
+      11,
+      22,
+      9
+     ],
+     [
+      6,
+      2,
+      8
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.011,
+     "Still below": 0.015,
+     "Grew": 0.005
+    },
+    "governance": {
+     "Recovered": 0.009,
+     "Still below": 0.037,
+     "Grew": 0.032
+    },
+    "institution type": {
+     "Recovered": 0.012,
+     "Still below": 0.025,
+     "Grew": 0.035
+    },
+    "money": {
+     "Recovered": 0.072,
+     "Still below": 0.084,
+     "Grew": 0.085
+    },
+    "size": {
+     "Recovered": 0.043,
+     "Still below": 0.039,
+     "Grew": 0.074
+    }
+   }
+  },
+  "random forest|institution type": {
+   "model": "random forest",
+   "left_out": "institution type",
+   "macro_f1": 0.451,
+   "macro_f1_sd": 0.073,
+   "auc": 0.68,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.567,
+    "Still below": 0.526,
+    "Grew": 0.261
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      40,
+      23,
+      24
+     ],
+     [
+      12,
+      24,
+      6
+     ],
+     [
+      6,
+      3,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.016,
+     "Still below": 0.018,
+     "Grew": 0.008
+    },
+    "governance": {
+     "Recovered": 0.017,
+     "Still below": 0.052,
+     "Grew": 0.048
+    },
+    "money": {
+     "Recovered": 0.104,
+     "Still below": 0.113,
+     "Grew": 0.092
+    },
+    "region": {
+     "Recovered": 0.055,
+     "Still below": 0.09,
+     "Grew": 0.037
+    },
+    "size": {
+     "Recovered": 0.059,
+     "Still below": 0.057,
+     "Grew": 0.106
+    }
+   }
+  },
+  "random forest|governance": {
+   "model": "random forest",
+   "left_out": "governance",
+   "macro_f1": 0.445,
+   "macro_f1_sd": 0.069,
+   "auc": 0.68,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.591,
+    "Still below": 0.473,
+    "Grew": 0.271
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      38,
+      27,
+      22
+     ],
+     [
+      9,
+      25,
+      8
+     ],
+     [
+      4,
+      5,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.009,
+     "Still below": 0.01,
+     "Grew": 0.004
+    },
+    "institution type": {
+     "Recovered": 0.014,
+     "Still below": 0.026,
+     "Grew": 0.034
+    },
+    "money": {
+     "Recovered": 0.074,
+     "Still below": 0.086,
+     "Grew": 0.086
+    },
+    "region": {
+     "Recovered": 0.036,
+     "Still below": 0.056,
+     "Grew": 0.022
+    },
+    "size": {
+     "Recovered": 0.049,
+     "Still below": 0.046,
+     "Grew": 0.09
+    }
+   }
+  },
+  "random forest|fiscal-year end": {
+   "model": "random forest",
+   "left_out": "fiscal-year end",
+   "macro_f1": 0.457,
+   "macro_f1_sd": 0.092,
+   "auc": 0.688,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.585,
+    "Still below": 0.523,
+    "Grew": 0.262
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      42,
+      23,
+      22
+     ],
+     [
+      10,
+      24,
+      8
+     ],
+     [
+      6,
+      3,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "governance": {
+     "Recovered": 0.016,
+     "Still below": 0.046,
+     "Grew": 0.041
+    },
+    "institution type": {
+     "Recovered": 0.024,
+     "Still below": 0.036,
+     "Grew": 0.047
+    },
+    "money": {
+     "Recovered": 0.107,
+     "Still below": 0.119,
+     "Grew": 0.102
+    },
+    "region": {
+     "Recovered": 0.05,
+     "Still below": 0.072,
+     "Grew": 0.028
+    },
+    "size": {
+     "Recovered": 0.06,
+     "Still below": 0.059,
+     "Grew": 0.096
+    }
+   }
+  },
+  "LightGBM|none": {
+   "model": "LightGBM",
+   "left_out": "none",
+   "macro_f1": 0.463,
+   "macro_f1_sd": 0.086,
+   "auc": 0.68,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.622,
+    "Still below": 0.502,
+    "Grew": 0.264
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      46,
+      20,
+      21
+     ],
+     [
+      12,
+      23,
+      7
+     ],
+     [
+      6,
+      3,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.046,
+     "Still below": 0.039,
+     "Grew": 0.071
+    },
+    "governance": {
+     "Recovered": 0.059,
+     "Still below": 0.251,
+     "Grew": 0.293
+    },
+    "institution type": {
+     "Recovered": 0.317,
+     "Still below": 0.309,
+     "Grew": 0.255
+    },
+    "money": {
+     "Recovered": 0.899,
+     "Still below": 0.913,
+     "Grew": 1.488
+    },
+    "region": {
+     "Recovered": 0.365,
+     "Still below": 0.408,
+     "Grew": 0.222
+    },
+    "size": {
+     "Recovered": 0.302,
+     "Still below": 0.431,
+     "Grew": 0.983
+    }
+   }
+  },
+  "LightGBM|size": {
+   "model": "LightGBM",
+   "left_out": "size",
+   "macro_f1": 0.48,
+   "macro_f1_sd": 0.075,
+   "auc": 0.694,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.636,
+    "Still below": 0.505,
+    "Grew": 0.3
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      48,
+      22,
+      17
+     ],
+     [
+      10,
+      24,
+      8
+     ],
+     [
+      5,
+      4,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.055,
+     "Still below": 0.023,
+     "Grew": 0.119
+    },
+    "governance": {
+     "Recovered": 0.046,
+     "Still below": 0.231,
+     "Grew": 0.154
+    },
+    "institution type": {
+     "Recovered": 0.284,
+     "Still below": 0.237,
+     "Grew": 0.271
+    },
+    "money": {
+     "Recovered": 0.732,
+     "Still below": 0.747,
+     "Grew": 1.326
+    },
+    "region": {
+     "Recovered": 0.363,
+     "Still below": 0.356,
+     "Grew": 0.013
+    }
+   }
+  },
+  "LightGBM|money": {
+   "model": "LightGBM",
+   "left_out": "money",
+   "macro_f1": 0.392,
+   "macro_f1_sd": 0.086,
+   "auc": 0.604,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.529,
+    "Still below": 0.377,
+    "Grew": 0.269
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      39,
+      29,
+      19
+     ],
+     [
+      19,
+      18,
+      5
+     ],
+     [
+      5,
+      4,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.234,
+     "Still below": 0.098,
+     "Grew": 0.031
+    },
+    "governance": {
+     "Recovered": 0.117,
+     "Still below": 0.242,
+     "Grew": 0.25
+    },
+    "institution type": {
+     "Recovered": 0.26,
+     "Still below": 0.242,
+     "Grew": 0.146
+    },
+    "region": {
+     "Recovered": 0.074,
+     "Still below": 0.521,
+     "Grew": 0.471
+    },
+    "size": {
+     "Recovered": 0.333,
+     "Still below": 0.377,
+     "Grew": 0.984
+    }
+   }
+  },
+  "LightGBM|region": {
+   "model": "LightGBM",
+   "left_out": "region",
+   "macro_f1": 0.442,
+   "macro_f1_sd": 0.084,
+   "auc": 0.663,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.6,
+    "Still below": 0.485,
+    "Grew": 0.241
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      44,
+      19,
+      24
+     ],
+     [
+      11,
+      21,
+      10
+     ],
+     [
+      6,
+      3,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.209,
+     "Still below": 0.052,
+     "Grew": 0.081
+    },
+    "governance": {
+     "Recovered": 0.08,
+     "Still below": 0.29,
+     "Grew": 0.199
+    },
+    "institution type": {
+     "Recovered": 0.232,
+     "Still below": 0.285,
+     "Grew": 0.166
+    },
+    "money": {
+     "Recovered": 0.683,
+     "Still below": 0.666,
+     "Grew": 0.98
+    },
+    "size": {
+     "Recovered": 0.192,
+     "Still below": 0.29,
+     "Grew": 0.693
+    }
+   }
+  },
+  "LightGBM|institution type": {
+   "model": "LightGBM",
+   "left_out": "institution type",
+   "macro_f1": 0.455,
+   "macro_f1_sd": 0.084,
+   "auc": 0.668,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.6,
+    "Still below": 0.499,
+    "Grew": 0.266
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      43,
+      23,
+      21
+     ],
+     [
+      12,
+      25,
+      5
+     ],
+     [
+      6,
+      3,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.029,
+     "Still below": 0.104,
+     "Grew": 0.09
+    },
+    "governance": {
+     "Recovered": 0.069,
+     "Still below": 0.248,
+     "Grew": 0.224
+    },
+    "money": {
+     "Recovered": 0.675,
+     "Still below": 0.836,
+     "Grew": 1.083
+    },
+    "region": {
+     "Recovered": 0.306,
+     "Still below": 0.307,
+     "Grew": 0.345
+    },
+    "size": {
+     "Recovered": 0.176,
+     "Still below": 0.342,
+     "Grew": 0.729
+    }
+   }
+  },
+  "LightGBM|governance": {
+   "model": "LightGBM",
+   "left_out": "governance",
+   "macro_f1": 0.456,
+   "macro_f1_sd": 0.082,
+   "auc": 0.68,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.621,
+    "Still below": 0.474,
+    "Grew": 0.272
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      47,
+      22,
+      18
+     ],
+     [
+      12,
+      21,
+      9
+     ],
+     [
+      5,
+      4,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "fiscal-year end": {
+     "Recovered": 0.052,
+     "Still below": 0.01,
+     "Grew": 0.0
+    },
+    "institution type": {
+     "Recovered": 0.294,
+     "Still below": 0.278,
+     "Grew": 0.118
+    },
+    "money": {
+     "Recovered": 0.541,
+     "Still below": 0.769,
+     "Grew": 1.164
+    },
+    "region": {
+     "Recovered": 0.302,
+     "Still below": 0.298,
+     "Grew": 0.309
+    },
+    "size": {
+     "Recovered": 0.255,
+     "Still below": 0.265,
+     "Grew": 0.676
+    }
+   }
+  },
+  "LightGBM|fiscal-year end": {
+   "model": "LightGBM",
+   "left_out": "fiscal-year end",
+   "macro_f1": 0.472,
+   "macro_f1_sd": 0.093,
+   "auc": 0.688,
+   "folds": 50,
+   "f1": {
+    "Recovered": 0.631,
+    "Still below": 0.505,
+    "Grew": 0.281
+   },
+   "confusion": {
+    "labels": [
+     "Recovered",
+     "Still below",
+     "Grew"
+    ],
+    "matrix": [
+     [
+      46,
+      18,
+      23
+     ],
+     [
+      11,
+      23,
+      8
+     ],
+     [
+      6,
+      3,
+      7
+     ]
+    ]
+   },
+   "shap": {
+    "governance": {
+     "Recovered": 0.065,
+     "Still below": 0.299,
+     "Grew": 0.137
+    },
+    "institution type": {
+     "Recovered": 0.286,
+     "Still below": 0.205,
+     "Grew": 0.147
+    },
+    "money": {
+     "Recovered": 0.592,
+     "Still below": 0.791,
+     "Grew": 1.2
+    },
+    "region": {
+     "Recovered": 0.351,
+     "Still below": 0.242,
+     "Grew": 0.254
+    },
+    "size": {
+     "Recovered": 0.234,
+     "Still below": 0.336,
+     "Grew": 0.73
+    }
+   }
+  }
+ }
+}

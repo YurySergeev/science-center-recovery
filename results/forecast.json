@@ -1,0 +1,1157 @@
+{
+ "models": {
+  "baseline": "No change",
+  "ar1": "AR(1)",
+  "es_org": "Smoothing, own curve",
+  "es_median": "Smoothing, pattern median",
+  "reversion_trend": "Bounce-back + trend"
+ },
+ "strengths": [
+  0.3,
+  0.5,
+  0.7
+ ],
+ "patterns": [
+  "all",
+  "Recovered",
+  "Still below",
+  "Grew"
+ ],
+ "default": "reversion_trend|0.5",
+ "runs": {
+  "baseline": {
+   "backtest": [
+    {
+     "pattern": "all",
+     "horizon": 1,
+     "n": 317,
+     "mae": 0.187,
+     "mase": 1.0
+    },
+    {
+     "pattern": "all",
+     "horizon": 2,
+     "n": 191,
+     "mae": 0.273,
+     "mase": 1.0
+    },
+    {
+     "pattern": "all",
+     "horizon": 3,
+     "n": 85,
+     "mae": 0.307,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 1,
+     "n": 192,
+     "mae": 0.157,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 2,
+     "n": 114,
+     "mae": 0.207,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 3,
+     "n": 51,
+     "mae": 0.236,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 1,
+     "n": 89,
+     "mae": 0.134,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 2,
+     "n": 56,
+     "mae": 0.199,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 3,
+     "n": 25,
+     "mae": 0.258,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 1,
+     "n": 36,
+     "mae": 0.478,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 2,
+     "n": 21,
+     "mae": 0.832,
+     "mase": 1.0
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 3,
+     "n": 9,
+     "mae": 0.849,
+     "mase": 1.0
+    }
+   ],
+   "forecast": [
+    {
+     "pattern": "Grew",
+     "fy": 2026,
+     "n": 16,
+     "median": 1.91,
+     "low": 1.21,
+     "high": 2.62
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2027,
+     "n": 16,
+     "median": 1.91,
+     "low": 0.81,
+     "high": 3.01
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2028,
+     "n": 16,
+     "median": 1.91,
+     "low": 0.81,
+     "high": 3.01
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2026,
+     "n": 87,
+     "median": 1.04,
+     "low": 0.78,
+     "high": 1.3
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2027,
+     "n": 87,
+     "median": 1.04,
+     "low": 0.69,
+     "high": 1.39
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2028,
+     "n": 87,
+     "median": 1.04,
+     "low": 0.68,
+     "high": 1.41
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2026,
+     "n": 42,
+     "median": 0.73,
+     "low": 0.51,
+     "high": 0.96
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2027,
+     "n": 42,
+     "median": 0.73,
+     "low": 0.44,
+     "high": 1.03
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2028,
+     "n": 42,
+     "median": 0.73,
+     "low": 0.36,
+     "high": 1.1
+    }
+   ]
+  },
+  "ar1": {
+   "backtest": [
+    {
+     "pattern": "all",
+     "horizon": 1,
+     "n": 317,
+     "mae": 0.328,
+     "mase": 1.751
+    },
+    {
+     "pattern": "all",
+     "horizon": 2,
+     "n": 191,
+     "mae": 0.452,
+     "mase": 1.656
+    },
+    {
+     "pattern": "all",
+     "horizon": 3,
+     "n": 85,
+     "mae": 0.527,
+     "mase": 1.715
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 1,
+     "n": 192,
+     "mae": 0.355,
+     "mase": 2.255
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 2,
+     "n": 114,
+     "mae": 0.401,
+     "mase": 1.943
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 3,
+     "n": 51,
+     "mae": 0.447,
+     "mase": 1.89
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 1,
+     "n": 89,
+     "mae": 0.272,
+     "mase": 2.024
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 2,
+     "n": 56,
+     "mae": 0.3,
+     "mase": 1.508
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 3,
+     "n": 25,
+     "mae": 0.32,
+     "mase": 1.242
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 1,
+     "n": 36,
+     "mae": 0.661,
+     "mase": 1.381
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 2,
+     "n": 21,
+     "mae": 1.07,
+     "mase": 1.286
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 3,
+     "n": 9,
+     "mae": 1.453,
+     "mase": 1.712
+    }
+   ],
+   "forecast": [
+    {
+     "pattern": "Grew",
+     "fy": 2026,
+     "n": 16,
+     "median": 2.08,
+     "low": 1.13,
+     "high": 3.03
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2027,
+     "n": 16,
+     "median": 2.22,
+     "low": 0.49,
+     "high": 3.94
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2028,
+     "n": 16,
+     "median": 2.32,
+     "low": 0.23,
+     "high": 4.41
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2026,
+     "n": 87,
+     "median": 0.89,
+     "low": 0.4,
+     "high": 1.38
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2027,
+     "n": 87,
+     "median": 0.84,
+     "low": 0.33,
+     "high": 1.36
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2028,
+     "n": 87,
+     "median": 0.82,
+     "low": 0.21,
+     "high": 1.43
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2026,
+     "n": 42,
+     "median": 0.57,
+     "low": 0.19,
+     "high": 0.95
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2027,
+     "n": 42,
+     "median": 0.55,
+     "low": 0.14,
+     "high": 0.96
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2028,
+     "n": 42,
+     "median": 0.55,
+     "low": 0.13,
+     "high": 0.97
+    }
+   ]
+  },
+  "es_org": {
+   "backtest": [
+    {
+     "pattern": "all",
+     "horizon": 1,
+     "n": 317,
+     "mae": 0.359,
+     "mase": 1.916
+    },
+    {
+     "pattern": "all",
+     "horizon": 2,
+     "n": 191,
+     "mae": 0.636,
+     "mase": 2.33
+    },
+    {
+     "pattern": "all",
+     "horizon": 3,
+     "n": 85,
+     "mae": 0.885,
+     "mase": 2.878
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 1,
+     "n": 192,
+     "mae": 0.296,
+     "mase": 1.881
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 2,
+     "n": 114,
+     "mae": 0.511,
+     "mase": 2.473
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 3,
+     "n": 51,
+     "mae": 0.723,
+     "mase": 3.062
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 1,
+     "n": 89,
+     "mae": 0.316,
+     "mase": 2.351
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 2,
+     "n": 56,
+     "mae": 0.522,
+     "mase": 2.625
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 3,
+     "n": 25,
+     "mae": 0.712,
+     "mase": 2.759
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 1,
+     "n": 36,
+     "mae": 0.801,
+     "mase": 1.675
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 2,
+     "n": 21,
+     "mae": 1.621,
+     "mase": 1.949
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 3,
+     "n": 9,
+     "mae": 2.281,
+     "mase": 2.688
+    }
+   ],
+   "forecast": [
+    {
+     "pattern": "Grew",
+     "fy": 2026,
+     "n": 16,
+     "median": 2.1,
+     "low": 0.94,
+     "high": 3.25
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2027,
+     "n": 16,
+     "median": 2.19,
+     "low": 0.1,
+     "high": 4.29
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2028,
+     "n": 16,
+     "median": 2.27,
+     "low": 0.0,
+     "high": 4.66
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2026,
+     "n": 87,
+     "median": 1.07,
+     "low": 0.57,
+     "high": 1.57
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2027,
+     "n": 87,
+     "median": 1.09,
+     "low": 0.28,
+     "high": 1.9
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2028,
+     "n": 87,
+     "median": 1.09,
+     "low": 0.0,
+     "high": 2.18
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2026,
+     "n": 42,
+     "median": 0.72,
+     "low": 0.17,
+     "high": 1.28
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2027,
+     "n": 42,
+     "median": 0.72,
+     "low": 0.0,
+     "high": 1.5
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2028,
+     "n": 42,
+     "median": 0.72,
+     "low": 0.0,
+     "high": 1.72
+    }
+   ]
+  },
+  "es_median": {
+   "backtest": [
+    {
+     "pattern": "all",
+     "horizon": 1,
+     "n": 317,
+     "mae": 0.311,
+     "mase": 1.659
+    },
+    {
+     "pattern": "all",
+     "horizon": 2,
+     "n": 191,
+     "mae": 0.494,
+     "mase": 1.81
+    },
+    {
+     "pattern": "all",
+     "horizon": 3,
+     "n": 85,
+     "mae": 0.654,
+     "mase": 2.128
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 1,
+     "n": 192,
+     "mae": 0.158,
+     "mase": 1.001
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 2,
+     "n": 114,
+     "mae": 0.353,
+     "mase": 1.709
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 3,
+     "n": 51,
+     "mae": 0.616,
+     "mase": 2.605
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 1,
+     "n": 89,
+     "mae": 0.248,
+     "mase": 1.844
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 2,
+     "n": 56,
+     "mae": 0.451,
+     "mase": 2.266
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 3,
+     "n": 25,
+     "mae": 0.661,
+     "mase": 2.564
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 1,
+     "n": 36,
+     "mae": 0.463,
+     "mase": 0.969
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 2,
+     "n": 21,
+     "mae": 0.696,
+     "mase": 0.837
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 3,
+     "n": 9,
+     "mae": 0.931,
+     "mase": 1.097
+    }
+   ],
+   "forecast": [
+    {
+     "pattern": "Grew",
+     "fy": 2026,
+     "n": 16,
+     "median": 2.2,
+     "low": 1.54,
+     "high": 2.86
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2027,
+     "n": 16,
+     "median": 2.43,
+     "low": 1.45,
+     "high": 3.41
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2028,
+     "n": 16,
+     "median": 2.61,
+     "low": 1.31,
+     "high": 3.92
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2026,
+     "n": 87,
+     "median": 1.03,
+     "low": 0.79,
+     "high": 1.28
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2027,
+     "n": 87,
+     "median": 1.03,
+     "low": 0.54,
+     "high": 1.51
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2028,
+     "n": 87,
+     "median": 1.02,
+     "low": 0.21,
+     "high": 1.84
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2026,
+     "n": 42,
+     "median": 0.7,
+     "low": 0.19,
+     "high": 1.2
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2027,
+     "n": 42,
+     "median": 0.67,
+     "low": 0.0,
+     "high": 1.39
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2028,
+     "n": 42,
+     "median": 0.65,
+     "low": 0.0,
+     "high": 1.5
+    }
+   ]
+  },
+  "reversion_trend|0.3": {
+   "backtest": [
+    {
+     "pattern": "all",
+     "horizon": 1,
+     "n": 317,
+     "mae": 0.158,
+     "mase": 0.843
+    },
+    {
+     "pattern": "all",
+     "horizon": 2,
+     "n": 191,
+     "mae": 0.229,
+     "mase": 0.84
+    },
+    {
+     "pattern": "all",
+     "horizon": 3,
+     "n": 85,
+     "mae": 0.271,
+     "mase": 0.882
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 1,
+     "n": 192,
+     "mae": 0.124,
+     "mase": 0.786
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 2,
+     "n": 114,
+     "mae": 0.174,
+     "mase": 0.843
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 3,
+     "n": 51,
+     "mae": 0.231,
+     "mase": 0.977
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 1,
+     "n": 89,
+     "mae": 0.116,
+     "mase": 0.863
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 2,
+     "n": 56,
+     "mae": 0.156,
+     "mase": 0.786
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 3,
+     "n": 25,
+     "mae": 0.215,
+     "mase": 0.832
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 1,
+     "n": 36,
+     "mae": 0.426,
+     "mase": 0.891
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 2,
+     "n": 21,
+     "mae": 0.674,
+     "mase": 0.81
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 3,
+     "n": 9,
+     "mae": 0.577,
+     "mase": 0.68
+    }
+   ],
+   "forecast": [
+    {
+     "pattern": "Grew",
+     "fy": 2026,
+     "n": 16,
+     "median": 1.92,
+     "low": 1.36,
+     "high": 2.49
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2027,
+     "n": 16,
+     "median": 1.91,
+     "low": 0.99,
+     "high": 2.83
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2028,
+     "n": 16,
+     "median": 1.9,
+     "low": 0.98,
+     "high": 2.82
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2026,
+     "n": 87,
+     "median": 1.03,
+     "low": 0.84,
+     "high": 1.22
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2027,
+     "n": 87,
+     "median": 1.02,
+     "low": 0.74,
+     "high": 1.3
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2028,
+     "n": 87,
+     "median": 1.02,
+     "low": 0.65,
+     "high": 1.38
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2026,
+     "n": 42,
+     "median": 0.73,
+     "low": 0.54,
+     "high": 0.91
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2027,
+     "n": 42,
+     "median": 0.73,
+     "low": 0.51,
+     "high": 0.96
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2028,
+     "n": 42,
+     "median": 0.72,
+     "low": 0.35,
+     "high": 1.1
+    }
+   ]
+  },
+  "reversion_trend|0.5": {
+   "backtest": [
+    {
+     "pattern": "all",
+     "horizon": 1,
+     "n": 317,
+     "mae": 0.158,
+     "mase": 0.843
+    },
+    {
+     "pattern": "all",
+     "horizon": 2,
+     "n": 191,
+     "mae": 0.226,
+     "mase": 0.829
+    },
+    {
+     "pattern": "all",
+     "horizon": 3,
+     "n": 85,
+     "mae": 0.271,
+     "mase": 0.882
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 1,
+     "n": 192,
+     "mae": 0.122,
+     "mase": 0.777
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 2,
+     "n": 114,
+     "mae": 0.169,
+     "mase": 0.82
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 3,
+     "n": 51,
+     "mae": 0.231,
+     "mase": 0.977
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 1,
+     "n": 89,
+     "mae": 0.118,
+     "mase": 0.879
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 2,
+     "n": 56,
+     "mae": 0.156,
+     "mase": 0.785
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 3,
+     "n": 25,
+     "mae": 0.215,
+     "mase": 0.832
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 1,
+     "n": 36,
+     "mae": 0.431,
+     "mase": 0.901
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 2,
+     "n": 21,
+     "mae": 0.673,
+     "mase": 0.809
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 3,
+     "n": 9,
+     "mae": 0.577,
+     "mase": 0.68
+    }
+   ],
+   "forecast": [
+    {
+     "pattern": "Grew",
+     "fy": 2026,
+     "n": 16,
+     "median": 1.88,
+     "low": 1.32,
+     "high": 2.44
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2027,
+     "n": 16,
+     "median": 1.87,
+     "low": 0.95,
+     "high": 2.79
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2028,
+     "n": 16,
+     "median": 1.86,
+     "low": 0.94,
+     "high": 2.78
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2026,
+     "n": 87,
+     "median": 1.02,
+     "low": 0.82,
+     "high": 1.22
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2027,
+     "n": 87,
+     "median": 1.01,
+     "low": 0.73,
+     "high": 1.3
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2028,
+     "n": 87,
+     "median": 1.01,
+     "low": 0.65,
+     "high": 1.38
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2026,
+     "n": 42,
+     "median": 0.74,
+     "low": 0.55,
+     "high": 0.92
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2027,
+     "n": 42,
+     "median": 0.72,
+     "low": 0.49,
+     "high": 0.95
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2028,
+     "n": 42,
+     "median": 0.71,
+     "low": 0.34,
+     "high": 1.09
+    }
+   ]
+  },
+  "reversion_trend|0.7": {
+   "backtest": [
+    {
+     "pattern": "all",
+     "horizon": 1,
+     "n": 317,
+     "mae": 0.163,
+     "mase": 0.87
+    },
+    {
+     "pattern": "all",
+     "horizon": 2,
+     "n": 191,
+     "mae": 0.226,
+     "mase": 0.826
+    },
+    {
+     "pattern": "all",
+     "horizon": 3,
+     "n": 85,
+     "mae": 0.271,
+     "mase": 0.882
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 1,
+     "n": 192,
+     "mae": 0.124,
+     "mase": 0.788
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 2,
+     "n": 114,
+     "mae": 0.167,
+     "mase": 0.81
+    },
+    {
+     "pattern": "Recovered",
+     "horizon": 3,
+     "n": 51,
+     "mae": 0.231,
+     "mase": 0.977
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 1,
+     "n": 89,
+     "mae": 0.123,
+     "mase": 0.914
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 2,
+     "n": 56,
+     "mae": 0.157,
+     "mase": 0.788
+    },
+    {
+     "pattern": "Still below",
+     "horizon": 3,
+     "n": 25,
+     "mae": 0.215,
+     "mase": 0.832
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 1,
+     "n": 36,
+     "mae": 0.451,
+     "mase": 0.943
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 2,
+     "n": 21,
+     "mae": 0.677,
+     "mase": 0.814
+    },
+    {
+     "pattern": "Grew",
+     "horizon": 3,
+     "n": 9,
+     "mae": 0.577,
+     "mase": 0.68
+    }
+   ],
+   "forecast": [
+    {
+     "pattern": "Grew",
+     "fy": 2026,
+     "n": 16,
+     "median": 1.84,
+     "low": 1.27,
+     "high": 2.42
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2027,
+     "n": 16,
+     "median": 1.84,
+     "low": 0.92,
+     "high": 2.76
+    },
+    {
+     "pattern": "Grew",
+     "fy": 2028,
+     "n": 16,
+     "median": 1.84,
+     "low": 0.92,
+     "high": 2.76
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2026,
+     "n": 87,
+     "median": 1.02,
+     "low": 0.82,
+     "high": 1.22
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2027,
+     "n": 87,
+     "median": 1.01,
+     "low": 0.74,
+     "high": 1.29
+    },
+    {
+     "pattern": "Recovered",
+     "fy": 2028,
+     "n": 87,
+     "median": 1.01,
+     "low": 0.65,
+     "high": 1.37
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2026,
+     "n": 42,
+     "median": 0.72,
+     "low": 0.54,
+     "high": 0.91
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2027,
+     "n": 42,
+     "median": 0.71,
+     "low": 0.48,
+     "high": 0.94
+    },
+    {
+     "pattern": "Still below",
+     "fy": 2028,
+     "n": 42,
+     "median": 0.71,
+     "low": 0.33,
+     "high": 1.08
+    }
+   ]
+  }
+ }
+}

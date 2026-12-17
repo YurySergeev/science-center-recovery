@@ -1,0 +1,71 @@
+{
+ "exported": "2026-12-17",
+ "source_commit": "9ac4bd5",
+ "quick": false,
+ "min_group": 5,
+ "files": [
+  "forecast.json",
+  "manifest.json",
+  "overview.json",
+  "patterns.json",
+  "predict.json",
+  "rules.json",
+  "trait_mix.json"
+ ],
+ "computed": {
+  "patterns": [
+   "dtw-2-cap",
+   "dtw-2-nocap",
+   "dtw-3-cap",
+   "dtw-3-nocap",
+   "dtw-4-cap",
+   "dtw-4-nocap",
+   "dtw-5-cap",
+   "dtw-5-nocap",
+   "dtw-6-cap",
+   "dtw-6-nocap",
+   "euclidean-2-cap",
+   "euclidean-2-nocap",
+   "euclidean-3-cap",
+   "euclidean-3-nocap",
+   "euclidean-4-cap",
+   "euclidean-4-nocap",
+   "euclidean-5-cap",
+   "euclidean-5-nocap",
+   "euclidean-6-cap",
+   "euclidean-6-nocap"
+  ],
+  "predict": [
+   "LightGBM|fiscal-year end",
+   "LightGBM|governance",
+   "LightGBM|institution type",
+   "LightGBM|money",
+   "LightGBM|none",
+   "LightGBM|region",
+   "LightGBM|size",
+   "decision tree|fiscal-year end",
+   "decision tree|governance",
+   "decision tree|institution type",
+   "decision tree|money",
+   "decision tree|none",
+   "decision tree|region",
+   "decision tree|size",
+   "random forest|fiscal-year end",
+   "random forest|governance",
+   "random forest|institution type",
+   "random forest|money",
+   "random forest|none",
+   "random forest|region",
+   "random forest|size"
+  ],
+  "forecast": [
+   "ar1",
+   "baseline",
+   "es_median",
+   "es_org",
+   "reversion_trend|0.3",
+   "reversion_trend|0.5",
+   "reversion_trend|0.7"
+  ]
+ }
+}
