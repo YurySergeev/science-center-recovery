@@ -1,0 +1,12 @@
+# Render Blueprint: Dashboard > New > Blueprint > pick this repo. Free plan.
+# Deploys after the GitHub tests pass on main (they include the privacy check on results/).
+services:
+  - type: web
+    name: science-center-recovery
+    runtime: docker
+    plan: free
+    region: ohio
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: checksPass
