@@ -1,0 +1,18 @@
+# Public sandbox: light theme in the main site's colors, square corners, no developer menu, no usage statistics.
+[server]
+headless = true
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#d4002a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f2f2"
+textColor = "#111111"
+baseRadius = "none"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap, sans-serif"
