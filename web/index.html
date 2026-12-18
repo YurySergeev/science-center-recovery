@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="site.css?v=2026-12-17">
-  <link rel="stylesheet" href="style.css?v=2026-12-17">
+  <link rel="stylesheet" href="style.css?v=2026-12-18">
   <script>
     document.documentElement.classList.add('js');
     // Restore Sport mode before first paint. Shared with the main site: same origin, same key.
@@ -29,10 +29,10 @@
       <nav class="nav" id="site-nav" aria-label="Sections">
         <ul>
           <li><a href="#finding">Finding</a></li>
-          <li><a href="#predicts">What predicts it</a></li>
-          <li><a href="#next">What's next</a></li>
-          <li><a href="#built">How it's built</a></li>
+          <li><a href="#predicts">Predictors</a></li>
+          <li><a href="#next">Forecast</a></li>
           <li><a href="#checks">Checks</a></li>
+          <li><a href="story/">Story</a></li>
         </ul>
       </nav>
       <!-- Gear selector, seen from the driver's seat (windshield at the top): a D/S indicator in a
@@ -221,7 +221,7 @@
             </p>
             <p class="finding-copy" data-reveal>The forecast moves each organization part of the way back to its own recent average, plus its pattern's latest yearly change, counted half as much each year further ahead:</p>
             <p class="formula" data-reveal>Â(h) = last + (1 − (1 − s)<sup>h</sup>)(m − last) + g(0.5 + … + 0.5<sup>h</sup>)</p>
-            <p class="finding-copy" data-reveal>with s = 0.5 the bounce-back strength, m the organization's recent average and g its pattern's change. Tested on years that are already known, its one-year error is <span data-src="forecast.json:runs/reversion_trend|0.5/backtest/0/mase" data-format="2">0.84</span> of the error of assuming no change.</p>
+            <p class="finding-copy" data-reveal>with s = 0.5 the bounce-back strength, m the organization's recent average and g its pattern's change. Tested on years that are already known, its one-year error is <span data-src="forecast.json:runs/reversion_trend|0.5/backtest/0/mase" data-format="2">0.84</span> of the error of assuming no change. Its two settings were chosen after looking at those same years, so that figure is optimistic.</p>
           </div>
           <figure class="evidence" data-reveal>
             <figcaption class="evidence-caption">Median index and forecast, FY19–28</figcaption>
@@ -283,6 +283,7 @@
           <li class="check"><span class="check-icon" aria-hidden="true">✓</span><span class="check-body"><span class="check-name">Nothing identifies an organization</span><span class="check-ref">Every published number summarizes at least 5 organizations, curves are medians, and a privacy check runs on every file before each deploy.</span></span></li>
         </ul>
         <p class="limits" data-reveal><strong>Limits.</strong> The survey is voluntary, and organizations that closed stop answering, so the field looks healthier than it was. <span data-src="overview.json:headline/organizations_grouped">145</span> organizations is a small sample, and these are associations, not causes.</p>
+        <p class="story-link" data-reveal>Each of these checks exists because something went wrong first. <a class="inline-link" href="story/">Behind the numbers: eight problems and how we caught them</a> <span aria-hidden="true">→</span></p>
 
         <div class="cta" data-reveal>
           <p class="cta-title">Try the methods yourself.</p>
@@ -304,6 +305,7 @@
       <p class="footer-status"><span class="status-dot" aria-hidden="true"></span><span>Data: ASTC Annual Statistics, 2017–2025 surveys, used with permission. The survey data is not included.</span></p>
       <nav class="footer-links" aria-label="More">
         <a class="is-back" href="https://yurysergeev.github.io/"><span aria-hidden="true">←</span> Back to Yury Sergeev</a>
+        <a href="story/">Behind the numbers <span aria-hidden="true">→</span></a>
         <a href="https://science-center-recovery.onrender.com/" target="_blank" rel="noopener">Open the sandbox <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/YurySergeev/science-center-recovery">Results on GitHub <span aria-hidden="true">↗</span></a>
       </nav>
