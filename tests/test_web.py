@@ -1,6 +1,7 @@
 """The write-up pages: every number in them matches results/, and their files and links are in place."""
 import json
 import re
+import struct
 from pathlib import Path
 import pytest
 
@@ -66,3 +67,25 @@ def test_story_names_no_organization():
     for word in ["cosmocaixa", "mosac", "carnegie", "kamin", "cosmosphere", "aquatika", "explora", "houston",
                  "boston", "great lakes", "glsc", "o0"]:
         assert word not in text, word
+
+
+URLS = {"index.html": "https://yurysergeev.github.io/science-center-recovery/",
+        "story/index.html": "https://yurysergeev.github.io/science-center-recovery/story/"}
+
+
+@pytest.mark.parametrize("page", PAGES)
+def test_link_preview(page):
+    """Each page's Open Graph tags point at its own address and at a 1200x630 card that ships with it."""
+    html, url = _html(page), URLS[page]
+    meta = dict(re.findall(r'<meta (?:property|name)="((?:og|twitter):[\w:]+)" content="([^"]*)">', html))
+    assert f'<link rel="canonical" href="{url}">' in html
+    assert meta["og:url"] == url
+    assert meta["og:title"] and meta["og:description"] and meta["og:image:alt"]
+    assert meta["twitter:card"] == "summary_large_image"
+    image = meta["og:image"]
+    assert image.startswith(url), "the card lives next to its page"
+    card = (WEB / page).parent / image[len(url):]
+    head = card.read_bytes()[:24]
+    assert head[:8] == b"\x89PNG\r\n\x1a\n"
+    assert struct.unpack(">II", head[16:24]) == (1200, 630) == (int(meta["og:image:width"]), int(meta["og:image:height"]))
+    assert card.stat().st_size < 300_000, "keep the card small: some apps skip large images"
