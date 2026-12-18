@@ -4,8 +4,8 @@ Results of a data-mining project on how science centers' attendance recovered af
 Association of Science and Technology Centers (ASTC) Annual Statistics surveys of 2017-2025.
 
 - **Write-up:** https://yurysergeev.github.io/science-center-recovery/
-- **Sandbox:** https://science-center-recovery.onrender.com/ (free host: the first visit can take about a minute
-  while it starts)
+- **Sandbox:** https://science-center-recovery.onrender.com/ (free host: kept awake on weekdays from 8 am to 6 pm
+  New York time by `.github/workflows/keep-awake.yml`; at other times the first visit can take about a minute while it starts)
 
 ## What is in this repository
 
